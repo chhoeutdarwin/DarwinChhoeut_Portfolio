@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chhoeut Darwin | Portfolio</title>
+<meta name="description" content="Chhoeut Darwin - IT graduate and junior web designer/developer from Siem Reap, Cambodia. UI/UX, web development and poster design.">
+<meta name="theme-color" content="#0e1625">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23fbb02d'/%3E%3Ctext x='32' y='42' font-size='28' font-weight='800' text-anchor='middle' fill='%230e1625' font-family='Arial'%3ECD%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&family=Kantumruy+Pro:wght@400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+<header class="top" id="top">
+  <div class="catlane" id="catLane"></div>
+  <div class="wrap">
+    <div class="pill" id="pill">
+      <a class="logo" href="#home" aria-label="Home">CD</a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="menu" id="menu">
+          <li><a href="#home" data-i18n="nav.home">Home</a></li>
+          <li><a href="#about" data-i18n="nav.about">About Me</a></li>
+          <!-- <li><a href="#experience" data-i18n="nav.experience">Experience</a></li> -->
+          <li><a href="#projects" data-i18n="nav.projects">My work</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="actions">
+        <button class="ibtn" id="petBtn" type="button" aria-pressed="true" aria-label="Pets" title="Pets">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6.5" cy="10" r="1.8"/><circle cx="10.5" cy="6" r="1.8"/><circle cx="15.5" cy="6" r="1.8"/><circle cx="19" cy="10.5" r="1.8"/><path d="M12.5 12.5c-3 0-5.5 3.2-4.6 5.4.8 1.8 3 1.5 4.6 1.5s3.8.3 4.6-1.5c.9-2.2-1.6-5.4-4.6-5.4z"/></svg>
+        </button>
+        <button class="ibtn" id="themeBtn" type="button" aria-label="Switch theme" title="Switch theme">
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        </button>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-lang="en" class="on" aria-pressed="true">EN</button>
+          <button type="button" data-lang="km" aria-pressed="false">ខ្មែរ</button>
+        </div>
+        <button class="ibtn burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="hello" data-i18n="hero.hello">Hello, I'm</p>
+        <h1 class="name" id="name" aria-label="Chhoeut Darwin"></h1>
+        <p class="role" id="role" aria-live="off"></p>
+        <p class="lead" data-i18n="hero.lead">I design and build conversion-focused interfaces that look polished, load fast, and feel effortless on every device.</p>
+        <div class="cta">
+          <a class="btn gold" href="#projects" data-i18n="hero.projects">View Projects</a>
+          <a class="btn dash" href="assets/cv/DarwinChhoeut_CV.pdf" download data-i18n="hero.downloadCv">Download CV</a>
+        </div>
+        <div class="pills">
+          <span data-i18n="hero.freelance">Available for freelance</span>
+          <span data-i18n="hero.based">Based in Cambodia</span>
+          <span data-i18n="hero.fast">Fast delivery, clean code</span>
+        </div>
+        <div class="social" aria-label="Social links">
+          <a href="https://www.linkedin.com/in/chhoeut-darwin-17b0383ba/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5A2.5 2.5 0 1 1 2.5 6a2.5 2.5 0 0 1 2.48-2.5ZM3 21V9h4v12H3Zm7 0V9h3.8v1.7h.1A4.2 4.2 0 0 1 17.7 8.6C21 8.6 22 10.8 22 14.1V21h-4v-6c0-1.4 0-3.1-1.9-3.1S14 13.6 14 15v6h-4Z"/></svg></a>
+          <a href="https://github.com/chhoeutdarwin" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .8a11.2 11.2 0 0 0-3.5 21.9c.6.1.8-.2.8-.6v-2.2c-3.4.8-4.1-1.4-4.1-1.4-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.8 1.2 1.8 1.2 1 .1 1.7-.5 2.1-.9.1-.7.4-1.1.7-1.4-2.7-.3-5.6-1.3-5.6-6A4.8 4.8 0 0 1 5.1 5c-.1-.3-.6-1.6.1-3.3 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6.2 0c2.4-1.5 3.4-1.2 3.4-1.2.7 1.7.2 3 .1 3.3a4.8 4.8 0 0 1 1.3 3.3c0 4.7-2.9 5.7-5.6 6 .4.3.8 1 .8 2v3c0 .4.2.7.8.6A11.2 11.2 0 0 0 12 .8Z"/></svg></a>
+          <a href="https://t.me/Darwin_Chhoeut" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21.8 4.6 18.6 19.7c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.3l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.4 3c.9-.3 1.7.2 1.4 1.6Z"/></svg></a>
+        </div>
+      </div>
+
+      <aside class="portrait-wrap" aria-label="Portrait">
+        <div class="sleeper" id="sleeper" title="Zzz">
+          <svg viewBox="0 0 120 64" aria-hidden="true">
+            <g class="o" stroke="var(--pet-stroke)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+              <path d="M96 52 C118 52 120 30 104 26" fill="none" stroke-width="10"/>
+              <path d="M96 52 C118 52 120 30 104 26" fill="none" stroke="#fbb02d" stroke-width="6"/>
+              <ellipse cx="62" cy="44" rx="42" ry="17" fill="#fbb02d"/>
+              <circle cx="30" cy="40" r="15" fill="#fbb02d"/>
+              <path d="M18 30 L16 12 L30 24Z" fill="#fbb02d"/><path d="M34 25 L46 12 L46 32Z" fill="#fbb02d"/>
+              <path d="M58 30 q3 6 1 12 M72 29 q3 6 1 12 M86 31 q3 5 1 10" fill="none" stroke="#d68f10"/>
+              <path d="M22 40 q4 3 8 0 M34 40 q4 3 8 0" fill="none" stroke-width="1.8"/>
+            </g>
+            <path d="M25 47 l3 2 l3 -2z" fill="#f47a8d"/>
+            <text class="zz" x="46" y="14">z</text><text class="zz" x="56" y="10">Z</text><text class="zz" x="68" y="6">z</text>
+          </svg>
+        </div>
+        <div class="arch">
+          <div class="clip">
+            <div class="mono" aria-hidden="true">CD</div>
+            <img src="assets/images/profile/pfp.jpg" alt="Portrait of Chhoeut Darwin" width="720" height="900" fetchpriority="high">
+          </div>
+          <div class="ring" aria-hidden="true">
+            <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs>
+              <circle cx="60" cy="60" r="58" fill="var(--bg)" stroke="var(--line)"/>
+              <text><textPath href="#circ">WEB DEV • UI/UX • POSTERS • </textPath></text>
+              <circle class="dot" cx="60" cy="60" r="7"/></svg>
+          </div>
+          <span class="sticker s1">Figma</span>
+          <span class="sticker s2">HTML · CSS · JS</span>
+          <span class="sticker s3">Photoshop</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="toolbelt" aria-label="Tools">
+    <div class="wrap"><h2 data-i18n="tools.title">Tools I work with</h2></div>
+    <div id="rows"></div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap about">
+      <div>
+        <ul class="tags" aria-label="Skills">
+          <li class="tag" data-i18n="about.chips.ui">UI / UX Design</li>
+          <li class="tag" data-i18n="about.chips.web">Web Development</li>
+          <li class="tag" data-i18n="about.chips.poster">Poster Design</li>
+          <li class="tag">Figma</li>
+          <li class="tag" data-i18n="about.chips.responsive">AI-Assisted Research</li>
+          <li class="tag">Photoshop</li>
+          <li class="tag" data-i18n="about.chips.basicIt">Basic IT Support</li>
+        </ul>
+        <div class="edu">
+          <div class="cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v6"/></svg></div>
+          <div>
+            <h3>Build Bright University</h3>
+            <p data-i18n="edu.major">Information Technology</p>
+            <small>2022 – 2026 · GPA 3.32 / 4.00 · <span data-i18n="edu.note">Graduated with academic excellence</span></small>
+          </div>
+        </div>
+      </div>
+  
+      <div>        
+        <h2 class="traits"><span data-i18n="about.traits.first">CHHOUET</span><span data-i18n="about.traits.second">DARWIN</span></h2>
+        <p class="bio" data-i18n="about.bio">I'm an Information Technology graduate who combines thoughtful design with well-built code. I enjoy creating clear, useful digital experiences that look polished, work smoothly, and make sense from the first interaction.</p>
+        <div class="stats">
+          <div class="stat"><b data-count="7" data-suffix="+">7+</b><span data-i18n="about.projects">Projects Completed</span></div>
+          <div class="stat"><b data-count="2">2</b><span data-i18n="about.fields">Design &amp; Dev Fields</span></div>
+          <div class="stat"><b data-count="4">4</b><span data-i18n="about.years">Years of Study</span></div>
+        </div>
+        <div class="sign">
+          <a class="btn dash" href="assets/cv/DarwinChhoeut_CV.pdf" download><span data-i18n="about.downloadCv">Download CV</span><span aria-hidden="true">↗</span></a>
+          <em aria-hidden="true">Chhoeut Darwin</em>
+        </div>
+      </div>
+    </div>
+  </section>
+<section class="section" id="experience" style="padding-top:0">
+    <!-- <div class="wrap">
+      <div class="sec-head">
+        <h2 class="h2" data-i18n="exp.title">Experience &amp; Skills</h2>
+        <p class="hint" data-i18n="exp.hint">Where I have worked, studied, and what I can do.</p>
+      </div>
+      <div class="exp-grid">
+        <div class="exp-col">
+          <h3 class="col-title" data-i18n="exp.work">Work experience</h3>
+          <ol class="timeline">
+            <li class="tl">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <time class="tl-date" data-i18n="exp.job1.period">Jan 2023 – Dec 2025</time>
+              <h4 data-i18n="exp.job1.role">Ticket Seller / Customer Service</h4>
+              <p class="tl-org" data-i18n="exp.job1.org">Virak Buntham Express · Siem Reap, Cambodia</p>
+              <ul class="tl-list">
+                <li data-i18n="exp.job1.i1">Assisted customers with ticket purchases, schedules and travel inquiries.</li>
+                <li data-i18n="exp.job1.i2">Handled daily cash transactions and maintained accurate payment records.</li>
+                <li data-i18n="exp.job1.i3">Issued tickets and receipts accurately.</li>
+                <li data-i18n="exp.job1.i4">Communicated professionally with customers and handled routine inquiries.</li>
+              </ul>
+              <div class="tl-tags">
+                <span data-i18n="exp.job1.t1">Customer Service</span>
+                <span data-i18n="exp.job1.t2">Cash Handling</span>
+                <span data-i18n="exp.job1.t3">Travel Inquiries</span>
+              </div>
+            </li> -->
+            <!-- <li class="tl"> -->
+              <!-- <span class="tl-dot" aria-hidden="true"></span> -->
+              <!-- <time class="tl-date" data-i18n="exp.job2.period">Feb 2026 – Sep 2026</time>
+              <h4 data-i18n="exp.job2.role">Personal &amp; Administrative Assistant (Freelance)</h4>
+              <p class="tl-org" data-i18n="exp.job2.org">Individual Support</p>
+              <ul class="tl-list">
+                <li data-i18n="exp.job2.i1">Prepared, formatted, and organized documents, letters, and reports using MS Word and Excel.</li>
+                <li data-i18n="exp.job2.i2">Managed personal records and digital files accurately and confidentially.</li> -->
+              <!-- </ul>
+              <div class="tl-tags">
+                <span>MS Word</span>
+                <span>MS Excel</span>
+                <span data-i18n="exp.job2.t1">Document Formatting</span>
+              </div>
+            </li>
+          </ol> -->
+
+          <!-- <h3 class="col-title" data-i18n="exp.education">Education</h3>
+          <ol class="timeline">
+            <li class="tl">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <time class="tl-date">2022 – 2026</time>
+              <h4 data-i18n="exp.edu1.role">Bachelor of Science in Information Technology</h4> -->
+            <!-- <li class="tl">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <time class="tl-date">2021 – 2022</time>
+              <h4 data-i18n="exp.edu2.role">High School Diploma</h4>
+              <p class="tl-org" data-i18n="exp.edu2.org">Angkor High School</p>
+              <p class="tl-note" data-i18n="exp.edu2.note">Finished Grade 12.</p>
+            </li> -->
+          <!-- </ol>
+
+          <h3 class="col-title" data-i18n="exp.certs">Certifications</h3>
+          <ul class="certs">
+            <li><b>2026</b><span data-i18n="exp.cert1">Bachelor of Science in Information Technology · Build Bright University</span></li>
+            <li><b>2023</b><span data-i18n="exp.cert2">Microsoft Office (Word, Excel, PowerPoint) · SITS School</span></li>
+          </ul>
+        </div> -->
+
+        <!-- <div class="exp-col">
+          <h3 class="col-title" data-i18n="skills.core">Core skills</h3>
+          <ul class="chips2">
+            <li data-i18n="skills.c1">Customer Service</li>
+            <li data-i18n="skills.c2">Problem Solving</li>
+            <li data-i18n="skills.c3">Microsoft Office</li>
+            <li data-i18n="skills.c4">Teamwork</li>
+            <li data-i18n="skills.c5">Fast Learning &amp; Adaptability</li>
+          </ul> -->
+
+          <!-- <h3 class="col-title" data-i18n="skills.title">Technical skills &amp; tools</h3>
+          <div class="skillgrid">
+            <div class="sk"><span data-i18n="skills.frontend">Frontend</span><b>HTML5</b></div>
+            <div class="sk"><span data-i18n="skills.styling">Styling</span><b>CSS3</b></div>
+            <div class="sk"><span data-i18n="skills.interactive">Interactive</span><b>JavaScript</b></div>
+            <div class="sk"><span data-i18n="skills.database">Database</span><b>MySQL</b></div>
+            <div class="sk"><span data-i18n="skills.versionControl">Version Control</span><b>Git</b></div>
+            <div class="sk"><span data-i18n="skills.uiux">UI/UX Design</span><b>Figma</b></div>
+            <div class="sk"><span data-i18n="skills.graphics">Graphics</span><b>Photoshop</b></div>
+            <div class="sk"><span data-i18n="skills.quickAssets">Quick Assets</span><b>Canva</b></div>
+            <div class="sk"><span data-i18n="skills.ide">IDE Editor</span><b>VS Code</b></div>
+          </div>
+          <ul class="chips2 more">
+            <li data-i18n="skills.m1">Basic IT Support: printer installation &amp; troubleshooting</li>
+            <li data-i18n="skills.m2">AI-Assisted Research</li>
+            <li data-i18n="skills.m3">Content Creation</li>
+            <li data-i18n="skills.m4">Coding</li>
+            <li data-i18n="skills.m5">Debugging</li>
+          </ul> -->
+
+          <!-- <h3 class="col-title" data-i18n="skills.languages">Languages</h3>
+          <ul class="langs">
+            <li><span data-i18n="skills.l1">Khmer</span><i class="lv" style="--n:5" aria-hidden="true"></i><em data-i18n="skills.l1v">Native</em></li>
+            <li><span data-i18n="skills.l2">English</span><i class="lv" style="--n:4" aria-hidden="true"></i><em data-i18n="skills.l2v">Upper-Intermediate</em></li>
+          </ul>
+        </div>
+      </div> -->
+    <!-- </div>
+  </section> -->
+
+  <section class="section" id="projects" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="h2" data-i18n="projects.title">Recently Worked</h2>
+        <p class="hint" id="hint" data-i18n="projects.hint">Click a poster to enlarge it.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter work">
+        <button type="button" data-filter="poster" aria-pressed="true" data-i18n="projects.poster">Poster Design</button>
+        <button type="button" data-filter="uxui" aria-pressed="false" data-i18n="projects.uxui">UX/UI Design</button>
+        <button type="button" data-filter="website" aria-pressed="false" data-i18n="projects.website">Web Development</button>
+      </div>
+      <div class="board" id="board"></div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" style="padding-top:0">
+    <div class="wrap contact">
+      <div>
+        <h2 class="h2" data-i18n="contact.build">Let's build something</h2>
+        <p class="lead2" data-i18n="contact.open">Open to web development roles, freelance projects, and collaborations.</p>
+        <div class="chips">
+          <a class="btn" href="https://www.linkedin.com/in/chhoeut-darwin-17b0383ba/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path d="M4.98 3.5A2.5 2.5 0 1 1 2.5 6a2.5 2.5 0 0 1 2.48-2.5ZM3 21V9h4v12H3Zm7 0V9h3.8v1.7h.1A4.2 4.2 0 0 1 17.7 8.6C21 8.6 22 10.8 22 14.1V21h-4v-6c0-1.4 0-3.1-1.9-3.1S14 13.6 14 15v6h-4Z"/></svg>LinkedIn</a>
+          <a class="btn" href="https://github.com/chhoeutdarwin" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path d="M12 .8a11.2 11.2 0 0 0-3.5 21.9c.6.1.8-.2.8-.6v-2.2c-3.4.8-4.1-1.4-4.1-1.4-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.8 1.2 1.8 1.2 1 .1 1.7-.5 2.1-.9.1-.7.4-1.1.7-1.4-2.7-.3-5.6-1.3-5.6-6A4.8 4.8 0 0 1 5.1 5c-.1-.3-.6-1.6.1-3.3 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6.2 0c2.4-1.5 3.4-1.2 3.4-1.2.7 1.7.2 3 .1 3.3a4.8 4.8 0 0 1 1.3 3.3c0 4.7-2.9 5.7-5.6 6 .4.3.8 1 .8 2v3c0 .4.2.7.8.6A11.2 11.2 0 0 0 12 .8Z"/></svg>GitHub</a>
+          <a class="btn" href="https://t.me/Darwin_Chhoeut" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path d="M21.8 4.6 18.6 19.7c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.3l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.4 3c.9-.3 1.7.2 1.4 1.6Z"/></svg>@Darwin_Chhoeut</a>
+        </div>
+        <ul class="reach">
+          <li><span data-i18n="contact.emailLabel">Email</span><a href="mailto:darwinchhoeut@gmail.com"><b>darwinchhoeut@gmail.com</b></a><button class="copy" type="button" data-copy="darwinchhoeut@gmail.com" data-i18n="contact.copyEmail">Copy email</button></li>
+          <li><span data-i18n="contact.phone">Phone</span><a href="tel:+855966356765"><b>096 6356 765</b></a><button class="copy" type="button" data-copy="096 6356 765" data-i18n="contact.copyPhone">Copy number</button></li>
+          <li><span data-i18n="contact.location">Location</span><b data-i18n="contact.locationValue">Siem Reap, Cambodia</b></li>
+        </ul>
+      </div>
+      <form id="contactForm" action="https://formspree.io/f/mjyggvqn" method="POST" autocomplete="on">
+        <h3 data-i18n="contact.quick">Quick message</h3>
+        <input type="hidden" name="_subject" value="New portfolio contact message">
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <label for="fName"><span data-i18n="contact.name">Name</span><input id="fName" name="name" type="text" data-i18n-ph="contact.namePlaceholder" placeholder="Your name" required></label>
+        <label for="fEmail"><span data-i18n="contact.email">Email</span><input id="fEmail" name="email" type="email" data-i18n-ph="contact.emailPlaceholder" placeholder="email@example.com" required></label>
+        <label for="fMsg"><span data-i18n="contact.message">Message</span><textarea id="fMsg" name="message" rows="4" data-i18n-ph="contact.messagePlaceholder" placeholder="Hi! I saw your portfolio and…" required></textarea></label>
+        <button class="btn gold" type="submit" data-i18n="contact.send" style="justify-content:center">Send</button>
+        <p class="fine" data-i18n="contact.inbox">Messages are sent directly to my inbox</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>© <span id="year"></span> Chhoeut Darwin • <span data-i18n="footer.role">Web Developer</span></p>
+    <a href="#home" data-i18n="footer.backTop">Back to top</a>
+  </div>
+</footer>
+
+<div class="doglane" id="dogLane"></div>
+<div class="sky" id="sky"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="lb" id="lb" aria-hidden="true">
+  <div class="back" data-close></div>
+  <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <button class="x" type="button" data-close aria-label="Close">×</button>
+    <div class="shot" id="lbShot"></div>
+    <p class="lbl" id="lbLabel" hidden></p>
+    <h3 id="lbTitle"></h3>
+    <p id="lbCap"></p>
+    <div class="lbtags" id="lbTags" hidden></div>
+    <h4 class="lbproc" id="lbProcTitle" hidden data-i18n="projects.modalProcess">Process</h4>
+    <ul class="lbsteps" id="lbSteps" hidden></ul>
+    <a class="lbact" id="lbAction" target="_blank" rel="noopener noreferrer" hidden></a>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
