@@ -33,7 +33,6 @@ Where to edit things
 - All text (EN + Khmer):  js/script.js, search for "const T = {"
 - Projects list:          js/script.js, search for "const P = ["
 - Poster pop-up details:  js/script.js, search for "const DET = {"
-- Tools marquee:          js/script.js, search for "const tools = ["
 - Experience / skills:    index.html, search for id="experience"
 - Email / phone:          index.html, search for "darwinchhoeut@gmail.com"
 - Contact form inbox:     index.html, the Formspree URL in <form id="contactForm">

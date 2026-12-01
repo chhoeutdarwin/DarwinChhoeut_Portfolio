@@ -75,69 +75,43 @@
       </div>
 
       <aside class="portrait-wrap" aria-label="Portrait">
-        <div class="sleeper" id="sleeper" title="Zzz">
-          <svg viewBox="0 0 120 64" aria-hidden="true">
-            <g class="o" stroke="var(--pet-stroke)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
-              <path d="M96 52 C118 52 120 30 104 26" fill="none" stroke-width="10"/>
-              <path d="M96 52 C118 52 120 30 104 26" fill="none" stroke="#fbb02d" stroke-width="6"/>
-              <ellipse cx="62" cy="44" rx="42" ry="17" fill="#fbb02d"/>
-              <circle cx="30" cy="40" r="15" fill="#fbb02d"/>
-              <path d="M18 30 L16 12 L30 24Z" fill="#fbb02d"/><path d="M34 25 L46 12 L46 32Z" fill="#fbb02d"/>
-              <path d="M58 30 q3 6 1 12 M72 29 q3 6 1 12 M86 31 q3 5 1 10" fill="none" stroke="#d68f10"/>
-              <path d="M22 40 q4 3 8 0 M34 40 q4 3 8 0" fill="none" stroke-width="1.8"/>
-            </g>
-            <path d="M25 47 l3 2 l3 -2z" fill="#f47a8d"/>
-            <text class="zz" x="46" y="14">z</text><text class="zz" x="56" y="10">Z</text><text class="zz" x="68" y="6">z</text>
-          </svg>
-        </div>
-        <div class="arch">
-          <div class="clip">
-            <div class="mono" aria-hidden="true">CD</div>
-            <img src="assets/images/profile/pfp.jpg" alt="Portrait of Chhoeut Darwin" width="720" height="900" fetchpriority="high">
-          </div>
-          <div class="ring" aria-hidden="true">
-            <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs>
-              <circle cx="60" cy="60" r="58" fill="var(--bg)" stroke="var(--line)"/>
-              <text><textPath href="#circ">WEB DEV • UI/UX • POSTERS • </textPath></text>
-              <circle class="dot" cx="60" cy="60" r="7"/></svg>
-          </div>
-          <span class="sticker s1">Figma</span>
-          <span class="sticker s2">HTML · CSS · JS</span>
-          <span class="sticker s3">Photoshop</span>
-        </div>
+        <figure class="profile-card">
+          <img class="profile-photo" src="assets/images/profile/pfp.jpg" alt="Portrait of Chhoeut Darwin" width="720" height="900" fetchpriority="high">
+          <figcaption class="profile-name">CHHOEUT DARWIN</figcaption>
+          <span class="profile-star" aria-hidden="true">✱</span>
+        </figure>
       </aside>
     </div>
-  </section>
-
-  <section class="toolbelt" aria-label="Tools">
-    <div class="wrap"><h2 data-i18n="tools.title">Tools I work with</h2></div>
-    <div id="rows"></div>
   </section>
 
   <section class="section" id="about">
     <div class="wrap about">
       <div>
-        <ul class="tags" aria-label="Skills">
-          <li class="tag" data-i18n="about.chips.ui">UI / UX Design</li>
-          <li class="tag" data-i18n="about.chips.web">Web Development</li>
-          <li class="tag" data-i18n="about.chips.poster">Poster Design</li>
-          <li class="tag">Figma</li>
-          <li class="tag" data-i18n="about.chips.responsive">AI-Assisted Research</li>
-          <li class="tag">Photoshop</li>
-          <li class="tag" data-i18n="about.chips.basicIt">Basic IT Support</li>
-        </ul>
-        <div class="edu">
-          <div class="cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v6"/></svg></div>
-          <div>
-            <h3>Build Bright University</h3>
-            <p data-i18n="edu.major">Information Technology</p>
-            <small>2022 – 2026 · GPA 3.32 / 4.00 · <span data-i18n="edu.note">Graduated with academic excellence</span></small>
-          </div>
+        <div class="education-list">
+          <h3 class="education-title" data-i18n="about.education">Education</h3>
+          <article class="edu">
+            <div class="cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v6"/></svg></div>
+            <div>
+              <h4>Build Bright University</h4>
+              <p data-i18n="edu.degree">Bachelor of Science in Information Technology</p>
+              <p class="edu-location" data-i18n="edu.location">Siem Reap, Cambodia</p>
+              <small>2022 – 2026 · GPA 3.32 / 4.00 · <span data-i18n="edu.note">Graduated with academic excellence</span></small>
+            </div>
+          </article>
+          <article class="edu">
+            <div class="cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v6"/></svg></div>
+            <div>
+              <h4>Angkor High School</h4>
+              <p data-i18n="edu.highSchoolDegree">BacII · High School Diploma</p>
+              <small>2021 – 2022 · <span data-i18n="edu.highSchoolNote">Completed Grade 12</span></small>
+            </div>
+          </article>
         </div>
       </div>
   
       <div>        
-        <h2 class="traits"><span data-i18n="about.traits.first">CHHOUET</span><span data-i18n="about.traits.second">DARWIN</span></h2>
+        <h2 class="about-label" data-i18n="about.heading">About Me</h2>
+        <h3 class="traits"><span data-i18n="about.traits.first">CHHOUET DARWIN</span><span data-i18n="about.traits.second">DARWIN</span></h3>
         <p class="bio" data-i18n="about.bio">I'm an Information Technology graduate who combines thoughtful design with well-built code. I enjoy creating clear, useful digital experiences that look polished, work smoothly, and make sense from the first interaction.</p>
         <div class="stats">
           <div class="stat"><b data-count="7" data-suffix="+">7+</b><span data-i18n="about.projects">Projects Completed</span></div>
@@ -265,8 +239,8 @@
       </div>
       <div class="filters" role="group" aria-label="Filter work">
         <button type="button" data-filter="poster" aria-pressed="true" data-i18n="projects.poster">Poster Design</button>
-        <button type="button" data-filter="uxui" aria-pressed="false" data-i18n="projects.uxui">UX/UI Design</button>
         <button type="button" data-filter="website" aria-pressed="false" data-i18n="projects.website">Web Development</button>
+        <button type="button" data-filter="uxui" aria-pressed="false" data-i18n="projects.uxui">UI/UX Design</button>
       </div>
       <div class="board" id="board"></div>
     </div>
@@ -304,7 +278,7 @@
 
 <footer>
   <div class="wrap foot">
-    <p>© <span id="year"></span> Chhoeut Darwin • <span data-i18n="footer.role">Web Developer</span></p>
+    <p>© <span id="year"></span> Chhoeut Darwin • <span data-i18n="footer.role">Designed &amp; built out of curiosity.</span></p>
     <a href="#home" data-i18n="footer.backTop">Back to top</a>
   </div>
 </footer>

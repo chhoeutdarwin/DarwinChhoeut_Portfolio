@@ -21,14 +21,14 @@
       "hero.lead":"I design and build conversion-focused interfaces that look polished, load fast, and feel effortless on every device.",
       "hero.projects":"View Projects","hero.downloadCv":"Download CV",
       "hero.freelance":"Available for freelance","hero.based":"Based in Siem Reap, Cambodia","hero.fast":"Fast delivery, clean code",
-      "tools.title":"Tools I work with",
 
       /* about */
+      "about.heading":"About Me","about.education":"Education",
       "about.traits.first":"CHHOUET DARWIN","about.traits.second":"Curious mind.",
       "about.bio":"I'm an Information Technology graduate who combines thoughtful design with well-built code. I enjoy creating clear, useful digital experiences that look polished, work smoothly, and make sense from the first interaction.",
       "about.projects":"Projects Completed","about.fields":"Design & Dev Fields","about.years":"Years of Study","about.downloadCv":"Download CV",
-      "about.chips.ui":"UI / UX Design","about.chips.web":"Web Development","about.chips.poster":"Poster Design","about.chips.responsive":"AI-Assisted Research","about.chips.basicIt":"Basic IT Support",
-      "edu.major":"Information Technology","edu.note":"Graduated with academic excellence",
+      "edu.degree":"Bachelor of Science in Information Technology","edu.location":"Siem Reap, Cambodia","edu.note":"Graduated with academic excellence",
+      "edu.highSchoolDegree":"BacII · High School Diploma","edu.highSchoolNote":"Completed Grade 12",
 
       /* experience */
       "exp.title":"Experience & Skills","exp.hint":"Where I have worked, studied, and what I can do.",
@@ -57,7 +57,7 @@
       "skills.languages":"Languages","skills.l1":"Khmer","skills.l1v":"Native","skills.l2":"English","skills.l2v":"Upper-Intermediate",
 
       /* projects */
-      "projects.title":"Recently Worked","projects.hint":"Click a poster to enlarge it.","projects.poster":"Poster Design","projects.uxui":"UX/UI Design","projects.website":"Web Development",
+      "projects.title":"Recently Worked","projects.hint":"Click a poster to enlarge it.","projects.poster":"Poster Design","projects.uxui":"UI/UX Design","projects.website":"Web Development",
       "projects.football":"Football Player Poster","projects.iceLatte":"Ice Latte Campaign","projects.independence":"Cambodian Independence Day","projects.water":"Cambodia Water Festival",
       "projects.urban":"Urban Trails","projects.coachpro":"CoachPro Dashboard",
       "projects.websiteMeta":"UX/UI · Figma · Website design","projects.urbanSummary":"Travel website UI for discovering destinations and local experiences.",
@@ -70,8 +70,8 @@
       "contact.location":"Location","contact.locationValue":"Siem Reap, Cambodia","contact.copied":"Copied!",
       "contact.quick":"Quick message","contact.name":"Name","contact.email":"Email","contact.message":"Message","contact.namePlaceholder":"Your name","contact.emailPlaceholder":"email@example.com","contact.messagePlaceholder":"Hi! I saw your portfolio and…","contact.send":"Send","contact.inbox":"Messages are sent directly to my inbox",
       "toast.fill":"Please fill out all fields.","toast.ok":"Thanks! Your message has been sent.","toast.fail":"The message could not be sent. Please try again.",
-      "footer.role":"Web Developer","footer.backTop":"Back to top",
-      "pet.cat":"meow ♥","pet.dog":"woof woof!","pet.bird":"tweet!","pet.sleep":"shhh, sleeping","pet.label":"Pets"
+      "footer.role":"Designed & built out of curiosity.","footer.backTop":"Back to top",
+      "pet.cat":"meow ♥","pet.bird":"tweet!","pet.sleep":"shhh, sleeping","pet.label":"Pets"
     },
     km: {
       /* navigation */
@@ -84,14 +84,14 @@
       "hero.lead":"ខ្ញុំរចនា និងបង្កើតចំណុចប្រទាក់ដែលស្អាត ឆាប់រហ័ស និងងាយស្រួលប្រើនៅលើគ្រប់ឧបករណ៍។",
       "hero.projects":"មើលគម្រោង","hero.downloadCv":"ទាញយក CV",
       "hero.freelance":"ទទួលការងារឯករាជ្យ","hero.based":"នៅសៀមរាប កម្ពុជា","hero.fast":"បញ្ចប់លឿន កូដស្អាត",
-      "tools.title":"ឧបករណ៍ដែលខ្ញុំប្រើ",
 
       /* about */
-      "about.traits.first":"រៀនអ្វីថ្មីលឿន","about.traits.second":"ចិត្តចង់ចេះដឹង",
+      "about.heading":"អំពីខ្ញុំ","about.education":"ការសិក្សា",
+      "about.traits.first":"ឈឿត ដាវីន","about.traits.second":"ចិត្តចង់ចេះដឹង",
       "about.bio":"ខ្ញុំជានិស្សិតបញ្ចប់ការសិក្សាផ្នែកព័ត៌មានវិទ្យា ដែលផ្សំរចនាជាមួយការសរសេរកូដដែលមានគុណភាព។ ខ្ញុំចូលចិត្តបង្កើតបទពិសោធន៍ឌីជីថលដែលស្អាត និងងាយស្រួលប្រើ។",
       "about.projects":"គម្រោងដែលបានធ្វើ","about.fields":"ផ្នែករចនា និងអភិវឌ្ឍន៍","about.years":"ឆ្នាំសិក្សា","about.downloadCv":"ទាញយក CV",
-      "about.chips.ui":"រចនា UI / UX","about.chips.web":"អភិវឌ្ឍន៍វែបសាយ","about.chips.poster":"រចនាប៉ុស្ត័រ","about.chips.responsive":"ការស្រាវជ្រាវជំនួយដោយ AI","about.chips.basicIt":"ជំនួយបច្ចេកទេស IT មូលដ្ឋាន",
-      "edu.major":"ព័ត៌មានវិទ្យា","edu.note":"បញ្ចប់ការសិក្សាដោយមានការទទួលស្គាល់ភាពឆ្នើម",
+      "edu.degree":"បរិញ្ញាបត្រវិទ្យាសាស្ត្រផ្នែកព័ត៌មានវិទ្យា","edu.location":"សៀមរាប កម្ពុជា","edu.note":"បញ្ចប់ការសិក្សាដោយមានការទទួលស្គាល់ភាពឆ្នើម",
+      "edu.highSchoolDegree":"បាក់ឌុប (BacII) · សញ្ញាបត្រមធ្យមសិក្សាទុតិយភូមិ","edu.highSchoolNote":"បញ្ចប់ថ្នាក់ទី 12",
 
       /* experience */
       "exp.title":"បទពិសោធន៍ និងជំនាញ","exp.hint":"កន្លែងដែលខ្ញុំបានធ្វើការ សិក្សា និងអ្វីដែលខ្ញុំអាចធ្វើបាន។",
@@ -120,7 +120,7 @@
       "skills.languages":"ភាសា","skills.l1":"ខ្មែរ","skills.l1v":"ភាសាកំណើត","skills.l2":"អង់គ្លេស","skills.l2v":"កម្រិតមធ្យមខ្ពស់",
 
       /* projects */
-      "projects.title":"ការងារថ្មីៗ","projects.hint":"ចុចលើប៉ុស្ត័រដើម្បីមើលធំ។","projects.poster":"រចនាប៉ុស្ត័រ","projects.uxui":"រចនា UX/UI","projects.website":"អភិវឌ្ឍន៍វែបសាយ",
+      "projects.title":"ការងារថ្មីៗ","projects.hint":"ចុចលើប៉ុស្ត័រដើម្បីមើលធំ។","projects.poster":"រចនាប៉ុស្ត័រ","projects.website":"អភិវឌ្ឍន៍វែបសាយ","projects.uxui":"រចនា UI/UX",
       "projects.football":"ប៉ុស្ត័រអត្តពលិកបាល់ទាត់","projects.iceLatte":"យុទ្ធនាការកូឡាតេទឹកកក","projects.independence":"ទិវាបុណ្យឯករាជ្យជាតិ","projects.water":"បុណ្យអុំទូក",
       "projects.urban":"Urban Trails","projects.coachpro":"CoachPro Dashboard",
       "projects.websiteMeta":"UX/UI · Figma · រចនាវែបសាយ","projects.urbanSummary":"ចំណុចប្រទាក់វែបសាយធ្វើដំណើរសម្រាប់ស្វែងរកទិសដៅ និងបទពិសោធន៍ក្នុងតំបន់។",
@@ -133,8 +133,8 @@
       "contact.location":"ទីតាំង","contact.locationValue":"សៀមរាប កម្ពុជា","contact.copied":"បានចម្លង!",
       "contact.quick":"ផ្ញើសាររហ័ស","contact.name":"ឈ្មោះ","contact.email":"អ៊ីមែល","contact.message":"សារ","contact.namePlaceholder":"ឈ្មោះរបស់អ្នក","contact.emailPlaceholder":"email@example.com","contact.messagePlaceholder":"សួស្តី! ខ្ញុំបានមើលផតហ្វូលីយ៉ូរបស់អ្នក…","contact.send":"ផ្ញើ","contact.inbox":"សារត្រូវបានផ្ញើដោយផ្ទាល់ទៅប្រអប់សំបុត្ររបស់ខ្ញុំ",
       "toast.fill":"សូមបំពេញព័ត៌មានឱ្យគ្រប់។","toast.ok":"អរគុណ! សាររបស់អ្នកត្រូវបានផ្ញើ។","toast.fail":"ផ្ញើសារមិនបានទេ សូមព្យាយាមម្ដងទៀត។",
-      "footer.role":"អ្នកអភិវឌ្ឍន៍វែបសាយ","footer.backTop":"ត្រឡប់ទៅលើ",
-      "pet.cat":"ម្យាវ ♥","pet.dog":"ហ្វូ ហ្វូ!","pet.bird":"ជុប ជុប!","pet.sleep":"ស្ងាត់ៗ កំពុងដេក","pet.label":"សត្វចិញ្ចឹម"
+      "footer.role":"រចនា និងបង្កើតឡើងដោយការចង់ដឹងចង់ឃើញ។","footer.backTop":"ត្រឡប់ទៅលើ",
+      "pet.cat":"ម្យាវ ♥","pet.bird":"ជុប ជុប!","pet.sleep":"ស្ងាត់ៗ កំពុងដេក","pet.label":"សត្វចិញ្ចឹម"
     }
   };
   let lang = store.get('pf-lang') === 'km' ? 'km' : 'en';
@@ -144,6 +144,7 @@
   (() => {
     const el = $('#name'); let i = 0;
     ['Chhoeut', 'Darwin'].forEach((w, n) => {
+      if (n) el.appendChild(document.createTextNode(' '));
       const s = document.createElement('span');
       s.className = 'w' + (n ? ' out' : ''); s.setAttribute('aria-hidden', 'true');
       s.innerHTML = [...w].map(c => `<span class="ch" style="--i:${i++}">${c}</span>`).join('');
@@ -168,19 +169,6 @@
     };
     step();
   }
-
-  /* ---------- tools marquee ---------- */
-  const tools = [['HTML5','#e34f26'],['CSS3','#1572b6'],['JavaScript','#f7df1e'],['MySQL','#00a3c4'],['Git','#f05032'],['Figma','#a259ff'],['Photoshop','#31a8ff'],['Canva','#00c4cc'],['VS Code','#2a9df4'],['UI/UX','#14b8a6'],['Poster design','#fbb02d']];
-  (() => {
-    const mk = (list, cls) => {
-      const row = document.createElement('div'); row.className = 'row ' + cls; row.setAttribute('aria-hidden', cls ? 'true' : 'false');
-      row.innerHTML = [...list, ...list].map(([n, c]) => `<span class="tool"><i style="--c:${c}"></i>${n}</span>`).join('');
-      return row;
-    };
-    const holder = $('#rows');
-    holder.appendChild(mk(tools, ''));
-    holder.appendChild(mk([...tools].reverse(), 'rev'));
-  })();
 
   /* ---------- projects ---------- */
   const FIG_URBAN = 'https://www.figma.com/proto/Nn4GtgnmZPujlKxviTHvQR/Tour-Travel-UI?node-id=26-177&p=f&t=oZ8zuhuzFvZUdkLS-0&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=26%3A177';
@@ -221,15 +209,15 @@
   };
 
   const P = [
-    { cat:'poster', key:'projects.football',     img:'assets/images/posters/haaland-poster.jpg',          a:'#3aa0ff', b:'#0a2c63', big:'HAALAND',      det:'haaland',      label:'POSTER DESIGN', tools:'Adobe Photoshop', fmt:'1200 x 1697 px', rot:-1.6 },
-    { cat:'poster', key:'projects.independence', img:'assets/images/posters/Cam_Independence.png',        a:'#1f6a38', b:'#0b2e18', big:'ឯករាជ្យជាតិ',  det:'independence', label:'POSTER DESIGN', tools:'Adobe Photoshop', fmt:'1080 x 1350 px', rot:1.4 },
-    { cat:'poster', key:'projects.water',        img:'assets/images/posters/water-festival-poster.png',   a:'#2ab0e8', b:'#0a4f8a', big:'បុណ្យអុំទូក',   det:'water',        label:'POSTER DESIGN', tools:'Adobe Photoshop', fmt:'1080 x 1350 px', rot:-1 },
-    { cat:'poster', key:'projects.iceLatte',     img:'assets/images/posters/ice-latte-poster.jpg',        a:'#e07a1d', b:'#6a2a08', big:'អាយឡាតេ',      det:'ice',          label:'POSTER DESIGN', tools:'Adobe Photoshop', fmt:'1080 x 1350 px', rot:1.8 },
-    { cat:'uxui', key:'projects.coachpro', img:'assets/images/projects/football-dashboard.png', a:'#14b8a6', b:'#0a3d4f', big:'CoachPro', metaKey:'projects.coachMeta', sumKey:'projects.coachSummary', links:[[FIG_COACH,'projects.viewPrototype']], det:'coachpro', label:'UI/UX DESIGN', tools:'Figma', fmt:'Dashboard UI', action:FIG_COACH, rot:1.2, web:true, land:true },
-    { cat:'uxui', key:'projects.urban', a:'#14b8a6', b:'#0a3d4f', big:'Urban Trails', metaKey:'projects.websiteMeta', sumKey:'projects.urbanSummary', links:[[FIG_URBAN,'projects.viewPrototype']], rot:-1.2, web:true },
-    { cat:'website', title:'Hush', img:'assets/images/projects/hush.png', a:'#6a4cff', b:'#1a1a4a', big:'Hush', links:[['https://chhoeutdarwin.github.io/Hush/','projects.liveDemo'],['https://github.com/chhoeutdarwin/Hush','']], rot:1.3, web:true },
-    { cat:'website', title:'Attendance Tracker', img:'assets/images/projects/tracker.png', a:'#14b8a6', b:'#0c2d4a', big:'Attendance Tracker', links:[['https://chhoeutdarwin.github.io/attendance-tracker/','projects.liveDemo'],['https://github.com/chhoeutdarwin/attendance-tracker','']], rot:-1.5, web:true },
-    { cat:'website', title:'Roomie', img:'assets/images/projects/roomie.png', a:'#fbb02d', b:'#7a3b00', big:'Roomie', links:[['https://chhoeutdarwin.github.io/UrRoomie/','projects.liveDemo'],['https://github.com/chhoeutdarwin/UrRoomie','']], rot:1, web:true }
+    { cat:'poster', key:'projects.football',     img:'assets/images/posters/haaland-poster.jpg',          a:'#3aa0ff', b:'#0a2c63', big:'HAALAND',      det:'haaland',      label:'POSTER DESIGN', tools:'Adobe Photoshop', fmt:'1200 x 1697 px' },
+    { cat:'poster', key:'projects.independence', img:'assets/images/posters/Cam_Independence.png',        a:'#1f6a38', b:'#0b2e18', big:'ឯករាជ្យជាតិ',  det:'independence', label:'POSTER DESIGN', tools:'Adobe Photoshop', fmt:'1080 x 1350 px' },
+    { cat:'poster', key:'projects.water',        img:'assets/images/posters/water-festival-poster.png',   a:'#2ab0e8', b:'#0a4f8a', big:'បុណ្យអុំទូក',   det:'water',        label:'POSTER DESIGN', tools:'Adobe Photoshop', fmt:'1080 x 1350 px' },
+    { cat:'poster', key:'projects.iceLatte',     img:'assets/images/posters/ice-latte-poster.jpg',        a:'#e07a1d', b:'#6a2a08', big:'អាយឡាតេ',      det:'ice',          label:'POSTER DESIGN', tools:'Adobe Photoshop', fmt:'1080 x 1350 px' },
+    { cat:'uxui', key:'projects.coachpro', img:'assets/images/projects/football-dashboard.png', a:'#14b8a6', b:'#0a3d4f', big:'CoachPro', metaKey:'projects.coachMeta', sumKey:'projects.coachSummary', links:[[FIG_COACH,'projects.viewPrototype']], det:'coachpro', label:'UI/UX DESIGN', tools:'Figma', fmt:'Dashboard UI', action:FIG_COACH, web:true, land:true },
+    { cat:'uxui', key:'projects.urban', a:'#14b8a6', b:'#0a3d4f', big:'Urban Trails', metaKey:'projects.websiteMeta', sumKey:'projects.urbanSummary', links:[[FIG_URBAN,'projects.viewPrototype']], web:true },
+    { cat:'website', title:'Hush', img:'assets/images/projects/hush.png', a:'#6a4cff', b:'#1a1a4a', big:'Hush', links:[['https://chhoeutdarwin.github.io/Hush/','projects.liveDemo'],['https://github.com/chhoeutdarwin/Hush','']], web:true },
+    { cat:'website', title:'Attendance Tracker', img:'assets/images/projects/tracker.png', a:'#14b8a6', b:'#0c2d4a', big:'Attendance Tracker', links:[['https://chhoeutdarwin.github.io/attendance-tracker/','projects.liveDemo'],['https://github.com/chhoeutdarwin/attendance-tracker','']], web:true },
+    { cat:'website', title:'Roomie', img:'assets/images/projects/roomie.png', a:'#fbb02d', b:'#7a3b00', big:'Roomie', links:[['https://chhoeutdarwin.github.io/UrRoomie/','projects.liveDemo'],['https://github.com/chhoeutdarwin/UrRoomie','']], web:true }
   ];
   let filter = 'poster';
   const board = $('#board');
@@ -238,7 +226,7 @@
     P.filter(p => p.cat === filter).forEach((p, n) => {
       const c = document.createElement('article');
       c.className = 'card' + (p.det ? ' zoom' : '');
-      c.style.setProperty('--rot', p.rot + 'deg'); c.style.setProperty('--n', n);
+      c.style.setProperty('--n', n);
       const title = p.title || t(p.key);
       const links = (p.links || []).map(([u, k]) => `<a href="${u}" target="_blank" rel="noopener noreferrer">${k ? t(k) : 'GitHub'} ↗</a>`).join('');
       c.innerHTML = `<div class="shot${p.land ? ' land' : ''}"><div class="ph${p.web ? ' web' : ''}" style="--a:${p.a};--b:${p.b}"><span>${p.big}</span></div>${p.img ? `<img src="${p.img}" alt="${title}" loading="lazy">` : ''}</div>
@@ -252,14 +240,6 @@
         const open = () => openLb(p, c);
         c.addEventListener('click', e => { if (!e.target.closest('a')) open(); });
         c.addEventListener('keydown', e => { if (e.target.closest('a')) return; if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
-      }
-      if (matchMedia('(hover:hover)').matches && !reduce) {
-        c.addEventListener('pointermove', e => {
-          const r = c.getBoundingClientRect();
-          c.style.setProperty('--ry', ((e.clientX - r.left) / r.width - .5) * 9 + 'deg');
-          c.style.setProperty('--rx', (.5 - (e.clientY - r.top) / r.height) * 9 + 'deg');
-        });
-        c.addEventListener('pointerleave', () => { c.style.setProperty('--rx', '0deg'); c.style.setProperty('--ry', '0deg'); });
       }
       board.appendChild(c);
     });
@@ -369,20 +349,6 @@
 
   /* ====================== PETS ====================== */
   const SVG = {
-    dog: `<svg viewBox="0 0 132 84" aria-label="dog"><g class="body">
-      <path class="tail" d="M24 36 C10 34 6 20 12 10" fill="none" stroke="var(--pet-stroke)" stroke-width="10" stroke-linecap="round"/>
-      <path class="tail" d="M24 36 C10 34 6 20 12 10" fill="none" stroke="#d99a5b" stroke-width="6" stroke-linecap="round"/>
-      <g class="leg b"><rect class="o" x="44" y="52" width="10" height="28" rx="5" fill="#b9793b"/></g>
-      <g class="leg a"><rect class="o" x="78" y="52" width="10" height="28" rx="5" fill="#b9793b"/></g>
-      <ellipse class="o" cx="62" cy="44" rx="38" ry="18" fill="#d99a5b"/>
-      <g class="leg a"><rect class="o" x="28" y="52" width="10" height="28" rx="5" fill="#d99a5b"/></g>
-      <g class="leg b"><rect class="o" x="90" y="52" width="10" height="28" rx="5" fill="#d99a5b"/></g>
-      <circle class="o" cx="104" cy="30" r="16" fill="#d99a5b"/>
-      <ellipse class="o" cx="119" cy="36" rx="10" ry="8" fill="#f2c999"/>
-      <circle cx="126" cy="33" r="3.4" fill="#0a101c"/>
-      <circle cx="108" cy="26" r="2.5" fill="#0a101c"/>
-      <path class="o" d="M95 17 q-13 4 -9 21 q9 0 13 -11z" fill="#8a5224"/>
-      <path d="M119 42 q2 9 7 4 q0 -3 -2 -6z" fill="#f47a8d" stroke="#0a101c" stroke-width="1.4"/></g></svg>`,
     cat: `<svg viewBox="0 0 120 80" aria-label="cat"><g class="body">
       <path class="tail" d="M28 48 C6 50 2 22 18 14" fill="none" stroke="var(--pet-stroke)" stroke-width="11" stroke-linecap="round"/>
       <path class="tail" d="M28 48 C6 50 2 22 18 14" fill="none" stroke="#fbb02d" stroke-width="7" stroke-linecap="round"/>
@@ -412,8 +378,6 @@
     $('#petBtn').setAttribute('aria-pressed', String(petState.on));
   }
   $('#petBtn').addEventListener('click', () => { petState.on = !petState.on; store.set('pf-pets', petState.on ? '1' : '0'); applyPets(); });
-  $('#sleeper').addEventListener('click', () => bubble($('#sleeper'), t('pet.sleep')));
-
   function makePet(kind, parent) {
     const el = document.createElement('div');
     el.className = 'pet ' + kind;
@@ -429,21 +393,16 @@
   function hop(el) { el.classList.remove('hop'); void el.offsetWidth; el.classList.add('hop'); setTimeout(() => el.classList.remove('hop'), 520); }
 
   const cat = makePet('cat', $('#catLane'));
-  const dog = makePet('dog', $('#dogLane'));
   cat.addEventListener('click', () => { bubble(cat, t('pet.cat')); hop(cat); });
-  dog.addEventListener('click', () => { bubble(dog, t('pet.dog')); hop(dog); });
 
   const C = { x: 40, dir: 1, mode: 'walk', until: 0, min: 0, max: 400, w: 78 };
-  const D = { x: 0, dir: 1, w: 100 };
-  let lastScroll = 0;
   function measure() {
     const r = $('#pill').getBoundingClientRect();
     C.w = cat.offsetWidth || 78; C.min = r.left + 18; C.max = Math.max(C.min + 40, r.right - C.w - 18);
-    D.w = dog.offsetWidth || 100;
     if (C.x > C.max) C.x = C.max;
   }
   addEventListener('resize', measure); measure();
-  addEventListener('scroll', () => { lastScroll = performance.now(); spy(); }, { passive: true });
+  addEventListener('scroll', spy, { passive: true });
 
   /* bird */
   let bird = null, nextBird = performance.now() + 4500;
@@ -475,17 +434,6 @@
       cat.style.transform = `translate3d(${C.x}px,0,0)`;
       cat.firstChild.style.transform = C.dir < 0 ? 'scaleX(-1)' : '';
 
-      /* dog runs with the scroll */
-      const max = Math.max(1, document.documentElement.scrollHeight - innerHeight);
-      const target = Math.min(1, scrollY / max) * Math.max(0, innerWidth - D.w - 8);
-      const diff = target - D.x;
-      D.x += diff * Math.min(1, dt * 5);
-      const moving = Math.abs(diff) > 3;
-      if (moving) D.dir = diff > 0 ? 1 : -1;
-      dog.classList.toggle('walk', moving); dog.classList.toggle('run', Math.abs(diff) > 90);
-      dog.style.transform = `translate3d(${D.x}px,0,0)`;
-      dog.firstChild.style.transform = D.dir < 0 ? 'scaleX(-1)' : '';
-
       /* bird crosses the sky */
       if (!bird && now > nextBird && !document.hidden) spawnBird(now);
       if (bird) {
@@ -505,7 +453,7 @@
   }
 
   /* ---------- init ---------- */
-  const pfp = $('.arch img');
+  const pfp = $('.profile-photo');
   if (pfp) { const hide = () => pfp.remove(); pfp.addEventListener('error', hide); if (pfp.complete && !pfp.naturalWidth) hide(); }
   applyPets();
   applyLang(lang);
