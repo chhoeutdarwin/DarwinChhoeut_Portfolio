@@ -63,7 +63,7 @@
       "projects.urban":"Urban Trails","projects.coachpro":"CoachPro Dashboard",
       "projects.websiteMeta":"UX/UI · Figma · Website design","projects.urbanSummary":"Travel website UI for discovering destinations and local experiences.",
       "projects.coachMeta":"UX/UI · Figma · Dashboard design","projects.coachSummary":"A football coach dashboard with fixtures, standings, and team stats in a clean teal layout.",
-      "projects.viewPrototype":"View prototype","projects.liveDemo":"Live demo","projects.modalProcess":"Process",
+      "projects.viewPrototype":"View prototype","projects.liveDemo":"Live demo",
 
       /* contact */
       "contact.build":"Let's build something","contact.open":"Open to internships, web development roles, freelance projects, and collaborations.",
@@ -127,7 +127,7 @@
       "projects.urban":"Urban Trails","projects.coachpro":"CoachPro Dashboard",
       "projects.websiteMeta":"UX/UI · Figma · រចនាវែបសាយ","projects.urbanSummary":"ចំណុចប្រទាក់វែបសាយធ្វើដំណើរសម្រាប់ស្វែងរកទិសដៅ និងបទពិសោធន៍ក្នុងតំបន់។",
       "projects.coachMeta":"UX/UI · Figma · រចនាផ្ទាំងគ្រប់គ្រង","projects.coachSummary":"ផ្ទាំងគ្រប់គ្រងសម្រាប់គ្រូបង្វឹកបាល់ទាត់ បង្ហាញកាលវិភាគប្រកួត ចំណាត់ថ្នាក់ និងស្ថិតិក្រុម ក្នុងប្លង់ពណ៌បៃតងទឹកសមុទ្រស្អាត។",
-      "projects.viewPrototype":"មើលគំរូ","projects.liveDemo":"មើលគម្រោង","projects.modalProcess":"ដំណើរការ",
+      "projects.viewPrototype":"មើលគំរូ","projects.liveDemo":"មើលគម្រោង",
 
       /* contact */
       "contact.build":"តោះបង្កើតអ្វីមួយ","contact.open":"ទទួលការងារកម្មសិក្សា ការងារអភិវឌ្ឍន៍វែបសាយ គម្រោងឯករាជ្យ និងការសហការបាន។",
@@ -179,34 +179,24 @@
   /* Details shown in the pop-up (lightbox) for posters and the CoachPro design. EN + Khmer. */
   const DET = {
     ice: {
-      en: { title:'Ice Latte Campaign', desc:'Two iced lattes with Khmer display type and warm coffee tones.',
-        steps:['Two drink sizes with price callouts','Warm coffee gradient','Khmer headline and product details','QR code and contact footer'] },
-      km: { title:'យុទ្ធនាការកូឡាតេទឹកកក', desc:'កូឡាតេទឹកកកពីរកែវ ជាមួយអក្សរខ្មែរសម្រាប់បង្ហាញ និងពណ៌កាហ្វេកក់ក្តៅ។',
-        steps:['ទំហំភេសជ្ជៈពីរ ជាមួយស្លាកតម្លៃ','ពណ៌ទឹកកាហ្វេកក់ក្តៅ (Gradient)','ចំណងជើងអក្សរខ្មែរ និងព័ត៌មានផលិតផល','កូដ QR និងព័ត៌មានទំនាក់ទំនងខាងក្រោម'] }
+      en: { title:'Ice Latte Campaign', desc:'Two iced lattes with Khmer display type and warm coffee tones.' },
+      km: { title:'យុទ្ធនាការកូឡាតេទឹកកក', desc:'កូឡាតេទឹកកកពីរកែវ ជាមួយអក្សរខ្មែរសម្រាប់បង្ហាញ និងពណ៌កាហ្វេកក់ក្តៅ។' }
     },
     independence: {
-      en: { title:'Cambodia Independence Day Poster', desc:"A celebratory poster for Cambodia's National Independence Day, featuring the Independence Monument, a white dove of peace, and the national flag on a rich green backdrop.",
-        steps:['Independence Monument as the focal point','White dove and flag symbolizing peace and nation','Bold Khmer display typography with 73rd anniversary number','Light-ray effect on a deep green gradient backdrop'] },
-      km: { title:'ប៉ុស្ត័រទិវាបុណ្យឯករាជ្យជាតិកម្ពុជា', desc:'ប៉ុស្ត័រអបអរសាទរទិវាបុណ្យឯករាជ្យជាតិកម្ពុជា មានវិមានឯករាជ្យ សត្វព្រាបសនៃសន្តិភាព និងទង់ជាតិ លើផ្ទៃខាងក្រោយពណ៌បៃតងចាស់។',
-        steps:['វិមានឯករាជ្យជាចំណុចសំខាន់','សត្វព្រាបស និងទង់ជាតិ តំណាងឱ្យសន្តិភាព និងជាតិ','អក្សរខ្មែរដិតៗ ជាមួយលេខខួបទី ៧៣','ឥទ្ធិពលកាំរស្មីពន្លឺលើផ្ទៃពណ៌បៃតងចាស់'] }
+      en: { title:'Cambodia Independence Day Poster', desc:"A celebratory poster for Cambodia's National Independence Day, featuring the Independence Monument, a white dove of peace, and the national flag on a rich green backdrop." },
+      km: { title:'ប៉ុស្ត័រទិវាបុណ្យឯករាជ្យជាតិកម្ពុជា', desc:'ប៉ុស្ត័រអបអរសាទរទិវាបុណ្យឯករាជ្យជាតិកម្ពុជា មានវិមានឯករាជ្យ សត្វព្រាបសនៃសន្តិភាព និងទង់ជាតិ លើផ្ទៃខាងក្រោយពណ៌បៃតងចាស់។' }
     },
     water: {
-      en: { title:'Cambodia Water Festival Poster', desc:"A golden dragon boat, floating lotus flowers, and riverside pagodas celebrate Cambodia's Water Festival.",
-        steps:['Ornate golden dragon boat','Floating lotus details','Blue river and riverside pagodas','Khmer celebratory typography'] },
-      km: { title:'ប៉ុស្ត័របុណ្យអុំទូក', desc:'ទូកនាគពណ៌មាស ផ្កាឈូកអណ្តែត និងវត្តបុរាណមាត់ទន្លេ អបអរសាទរបុណ្យអុំទូកកម្ពុជា។',
-        steps:['ទូកនាគពណ៌មាសលម្អយ៉ាងស្រស់ស្អាត','ព័ត៌មានលម្អិតផ្កាឈូកអណ្តែត','ទន្លេពណ៌ខៀវ និងវត្តនៅមាត់ទន្លេ','អក្សរខ្មែរសម្រាប់ពិធីអបអរសាទរ'] }
+      en: { title:'Cambodia Water Festival Poster', desc:"A golden dragon boat, floating lotus flowers, and riverside pagodas celebrate Cambodia's Water Festival." },
+      km: { title:'ប៉ុស្ត័របុណ្យអុំទូក', desc:'ទូកនាគពណ៌មាស ផ្កាឈូកអណ្តែត និងវត្តបុរាណមាត់ទន្លេ អបអរសាទរបុណ្យអុំទូកកម្ពុជា។' }
     },
     haaland: {
-      en: { title:'Sports Poster Design', desc:'Fan-made, non-commercial sports poster built on contrast and depth.',
-        steps:['Masked player cutout','Layered blue-card composition','Soft shadows for depth','3D vertical HAALAND typography','Kit-matched blue grading'] },
-      km: { title:'ប៉ុស្ត័រកីឡា', desc:'ប៉ុស្ត័រកីឡាបង្កើតដោយអ្នកគាំទ្រ មិនមែនសម្រាប់ពាណិជ្ជកម្ម ដោយផ្អែកលើភាពផ្ទុយគ្នា និងជម្រៅ។',
-        steps:['កាត់រូបកីឡាករចេញពីផ្ទៃ (Mask)','សមាសភាពកាតពណ៌ខៀវច្រើនស្រទាប់','ស្រមោលស្រាលបង្កើតជម្រៅ','អក្សរ HAALAND បញ្ឈរបែប 3D','ពណ៌ខៀវស៊ីគ្នានឹងអាវកីឡា'] }
+      en: { title:'Sports Poster Design', desc:'Fan-made, non-commercial sports poster built on contrast and depth.' },
+      km: { title:'ប៉ុស្ត័រកីឡា', desc:'ប៉ុស្ត័រកីឡាបង្កើតដោយអ្នកគាំទ្រ មិនមែនសម្រាប់ពាណិជ្ជកម្ម ដោយផ្អែកលើភាពផ្ទុយគ្នា និងជម្រៅ។' }
     },
     coachpro: {
-      en: { title:'CoachPro Dashboard', desc:'A football coach dashboard with fixtures, standings, and team stats in a clean teal layout.', action:'View in Figma ↗',
-        steps:['Layout and grid structure','Sidebar navigation and information hierarchy','Stat cards and standings table','Teal color palette and consistent spacing'] },
-      km: { title:'CoachPro Dashboard', desc:'ផ្ទាំងគ្រប់គ្រងសម្រាប់គ្រូបង្វឹកបាល់ទាត់ បង្ហាញកាលវិភាគប្រកួត ចំណាត់ថ្នាក់ និងស្ថិតិក្រុម ក្នុងប្លង់ពណ៌បៃតងទឹកសមុទ្រស្អាត។', action:'មើលក្នុង Figma ↗',
-        steps:['ប្លង់ និងរចនាសម្ព័ន្ធក្រឡាចត្រង្គ','របារនាវីហ្គេសិនចំហៀង និងលំដាប់ព័ត៌មាន','កាតស្ថិតិ និងតារាងចំណាត់ថ្នាក់','ក្បាច់ពណ៌បៃតងទឹកសមុទ្រ និងគម្លាតស៊ីសង្វាក់'] }
+      en: { title:'CoachPro Dashboard', desc:'A football coach dashboard with fixtures, standings, and team stats in a clean teal layout.', action:'View in Figma ↗' },
+      km: { title:'CoachPro Dashboard', desc:'ផ្ទាំងគ្រប់គ្រងសម្រាប់គ្រូបង្វឹកបាល់ទាត់ បង្ហាញកាលវិភាគប្រកួត ចំណាត់ថ្នាក់ និងស្ថិតិក្រុម ក្នុងប្លង់ពណ៌បៃតងទឹកសមុទ្រស្អាត។', action:'មើលក្នុង Figma ↗' }
     }
   };
 
@@ -268,10 +258,6 @@
     const tags = $('#lbTags');
     tags.replaceChildren(...[p.tools, p.fmt].filter(Boolean).map(x => { const s = document.createElement('span'); s.textContent = x; return s; }));
     tags.hidden = !tags.children.length;
-
-    const steps = $('#lbSteps');
-    steps.replaceChildren(...(d.steps || []).map(x => { const li = document.createElement('li'); li.textContent = x; return li; }));
-    steps.hidden = $('#lbProcTitle').hidden = !steps.children.length;
 
     const act = $('#lbAction');
     if (p.action) { act.href = p.action; act.textContent = d.action || 'Open ↗'; act.hidden = false; }

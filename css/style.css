@@ -179,7 +179,8 @@ button{font:inherit;color:inherit}
 .lb.open{display:grid}
 .lb .back{position:absolute;inset:0;background:rgba(5,10,18,.82);backdrop-filter:blur(8px)}
 .lb .dlg{position:relative;width:min(460px,100%);max-height:calc(100% - 20px);overflow:auto;padding:16px;border-radius:22px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);animation:pop .25s ease}
-.lb .shot{max-height:62vh;margin:0 auto}
+.lb .shot{width:fit-content;max-width:100%;max-height:62vh;margin:0 auto;aspect-ratio:auto;border-radius:0;background:transparent}
+.lb .shot img{position:relative;inset:auto;display:block;width:auto;height:auto;max-width:100%;max-height:62vh;object-fit:contain;border-radius:0}
 .lb h3{font:700 1.25rem var(--f-display);margin:14px 4px 4px}
 .lb p{color:var(--muted);font-size:.95rem;margin:0 4px}
 .lb .x{position:absolute;top:10px;right:10px;z-index:3;width:38px;height:38px;border-radius:50%;border:0;background:var(--bg);color:var(--text);font-size:1.5rem;line-height:1;cursor:pointer}
@@ -256,11 +257,8 @@ footer{padding:26px 0 46px;border-top:1px solid var(--line)}
 .lb .lbl+h3{margin-top:4px}
 .lbtags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 4px 0}
 .lbtags span{padding:5px 12px;border-radius:999px;background:var(--teal-soft);border:1px solid var(--line);font-size:.82rem;font-weight:600}
-.lbproc{margin:16px 4px 6px;padding-top:14px;border-top:1px solid var(--line);font:700 .95rem var(--f-display)}
-.lbsteps{margin:0 4px;padding-left:20px;color:var(--muted);font-size:.93rem}
-.lbsteps li{margin:3px 0}
-.lbsteps li::marker{color:var(--gold-text)}
 .lbact{display:inline-block;margin:16px 4px 2px;padding:9px 18px;border-radius:999px;background:var(--gold);color:var(--on-gold);font-weight:700;text-decoration:none;transition:transform .2s}
+.lbact[hidden]{display:none}
 .lbact:hover{transform:translateY(-2px)}
 
 /* ---------- experience & skills ---------- */
@@ -471,8 +469,9 @@ input,textarea{background:color-mix(in srgb,var(--bg) 72%,transparent);transitio
 
 /* ---------- lightbox ---------- */
 .lb .back{background:rgba(5,10,18,.78);backdrop-filter:blur(12px)}
-.lb .dlg{background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:26px}
-.lb .x{transition:transform .2s,background .2s}
+.lb .dlg{background:#14213a;color:#f0f7f3;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:26px}
+.lb .dlg p{color:rgba(207,225,218,.8)}
+.lb .x{background:#0e1625;color:#f0f7f3;transition:transform .2s,background .2s}
 .lb .x:hover{transform:rotate(90deg);background:var(--gold);color:var(--on-gold)}
 
 /* ---------- reveal on scroll (classes added by JS only) ---------- */
