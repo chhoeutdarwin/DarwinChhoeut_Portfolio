@@ -21,15 +21,16 @@
       "hero.lead":"I design and build conversion-focused interfaces that look polished, load fast, and feel effortless on every device.",
       "hero.projects":"View Projects","hero.downloadCv":"Download CV",
       "hero.freelance":"Available for freelance","hero.based":"Based in Siem Reap, Cambodia","hero.fast":"Fast delivery, clean code",
+      "portrait.name":"Chhoeut Darwin",
 
       /* about */
-      "about.heading":"About Me","about.education":"Education",
-      "about.traits.first":"CHHOUET DARWIN","about.traits.second":"Curious mind.",
+      "about.heading":"About Me","about.education":"Education","about.certifications":"Certifications & Courses",
+      "about.traits.first":"Chhoeut Darwin","about.traits.second":"Risk-taker",
       "about.bio":"I'm an Information Technology graduate who combines thoughtful design with well-built code. I enjoy creating clear, useful digital experiences that look polished, work smoothly, and make sense from the first interaction.",
       "about.projects":"Projects Completed","about.fields":"Design & Dev Fields","about.years":"Years of Study","about.downloadCv":"Download CV",
       "edu.degree":"Bachelor of Science in Information Technology","edu.location":"Siem Reap, Cambodia","edu.note":"Graduated with academic excellence",
       "edu.highSchoolDegree":"BacII · High School Diploma","edu.highSchoolNote":"Completed Grade 12",
-
+      "about.status":"Open for internships & freelance","about.grad":"IT Graduate · 2026","about.talk":"Get in touch","about.badge":"Class of 2026","about.tools":"Tools I work with",
       /* experience */
       "exp.title":"Experience & Skills","exp.hint":"Where I have worked, studied, and what I can do.",
       "exp.work":"Work experience","exp.education":"Education","exp.certs":"Certifications",
@@ -84,15 +85,16 @@
       "hero.lead":"ខ្ញុំរចនា និងបង្កើតចំណុចប្រទាក់ដែលស្អាត ឆាប់រហ័ស និងងាយស្រួលប្រើនៅលើគ្រប់ឧបករណ៍។",
       "hero.projects":"មើលគម្រោង","hero.downloadCv":"ទាញយក CV",
       "hero.freelance":"ទទួលការងារឯករាជ្យ","hero.based":"នៅសៀមរាប កម្ពុជា","hero.fast":"បញ្ចប់លឿន កូដស្អាត",
+      "portrait.name":"ឈឿត ដាវីន",
 
       /* about */
-      "about.heading":"អំពីខ្ញុំ","about.education":"ការសិក្សា",
+      "about.heading":"អំពីខ្ញុំ","about.education":"ការសិក្សា","about.certifications":"វិញ្ញាបនបត្រ និងវគ្គសិក្សា",
       "about.traits.first":"ឈឿត ដាវីន","about.traits.second":"ចិត្តចង់ចេះដឹង",
       "about.bio":"ខ្ញុំជានិស្សិតបញ្ចប់ការសិក្សាផ្នែកព័ត៌មានវិទ្យា ដែលផ្សំរចនាជាមួយការសរសេរកូដដែលមានគុណភាព។ ខ្ញុំចូលចិត្តបង្កើតបទពិសោធន៍ឌីជីថលដែលស្អាត និងងាយស្រួលប្រើ។",
       "about.projects":"គម្រោងដែលបានធ្វើ","about.fields":"ផ្នែករចនា និងអភិវឌ្ឍន៍","about.years":"ឆ្នាំសិក្សា","about.downloadCv":"ទាញយក CV",
       "edu.degree":"បរិញ្ញាបត្រវិទ្យាសាស្ត្រផ្នែកព័ត៌មានវិទ្យា","edu.location":"សៀមរាប កម្ពុជា","edu.note":"បញ្ចប់ការសិក្សាដោយមានការទទួលស្គាល់ភាពឆ្នើម",
       "edu.highSchoolDegree":"បាក់ឌុប (BacII) · សញ្ញាបត្រមធ្យមសិក្សាទុតិយភូមិ","edu.highSchoolNote":"បញ្ចប់ថ្នាក់ទី 12",
-
+      "about.status":"ទទួលកម្មសិក្សា និងការងារឯករាជ្យ","about.grad":"បញ្ចប់ផ្នែក IT · 2026","about.talk":"ទាក់ទងខ្ញុំ","about.badge":"ជំនាន់ឆ្នាំ 2026","about.tools":"ឧបករណ៍ដែលខ្ញុំប្រើ",
       /* experience */
       "exp.title":"បទពិសោធន៍ និងជំនាញ","exp.hint":"កន្លែងដែលខ្ញុំបានធ្វើការ សិក្សា និងអ្វីដែលខ្ញុំអាចធ្វើបាន។",
       "exp.work":"បទពិសោធន៍ការងារ","exp.education":"ការសិក្សា","exp.certs":"វិញ្ញាបនបត្រ",
@@ -289,6 +291,7 @@
     $$('[data-i18n-ph]').forEach(e => { e.placeholder = t(e.dataset.i18nPh); });
     $$('.lang button').forEach(b => { const on = b.dataset.lang === lang; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
     $('#petBtn').title = t('pet.label'); $('#petBtn').setAttribute('aria-label', t('pet.label'));
+    const tt = $('#toTop'); if (tt) { tt.setAttribute('aria-label', t('footer.backTop')); tt.title = t('footer.backTop'); }
     typeRole();
   }
   $$('.lang button').forEach(b => b.addEventListener('click', () => { applyLang(b.dataset.lang); renderBoard(); }));
@@ -452,6 +455,60 @@
     requestAnimationFrame(frame);
   }
 
+  /* ====================== VISUAL REFRESH (background + UX) ====================== */
+  /* cursor spotlight: moves the grid glow + warm light behind the page (mouse only) */
+  if (matchMedia('(hover:hover) and (pointer:fine)').matches && !reduce) {
+    let mx = innerWidth * .72, my = innerHeight * .24, tx = mx, ty = my, raf = 0;
+    const glide = () => {
+      mx += (tx - mx) * .14; my += (ty - my) * .14;
+      root.style.setProperty('--mx', mx.toFixed(1) + 'px');
+      root.style.setProperty('--my', my.toFixed(1) + 'px');
+      raf = (Math.abs(tx - mx) + Math.abs(ty - my) > .5) ? requestAnimationFrame(glide) : 0;
+    };
+    addEventListener('pointermove', e => { tx = e.clientX; ty = e.clientY; if (!raf) raf = requestAnimationFrame(glide); }, { passive: true });
+  }
+
+  /* scroll progress bar, sticky-nav state, back-to-top */
+  const progress = $('#progress'), topBar = $('#top'), toTop = $('#toTop');
+  let ticking = false;
+  function onScroll() {
+    ticking = false;
+    const max = document.documentElement.scrollHeight - innerHeight;
+    progress.style.setProperty('--p', max > 0 ? Math.min(1, scrollY / max).toFixed(4) : 0);
+    topBar.classList.toggle('scrolled', scrollY > 24);
+    toTop.classList.toggle('show', scrollY > 700);
+  }
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  toTop.addEventListener('click', () => scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }));
+
+  /* project cards: soft light that follows the cursor */
+  board.addEventListener('pointermove', e => {
+    const c = e.target.closest('.card'); if (!c) return;
+    const r = c.getBoundingClientRect();
+    c.style.setProperty('--cx', (e.clientX - r.left) + 'px');
+    c.style.setProperty('--cy', (e.clientY - r.top) + 'px');
+  }, { passive: true });
+
+  /* reveal-on-scroll (classes are added here, so without JS everything stays visible) */
+  if (!reduce && 'IntersectionObserver' in window) {
+    const targets = $$('.sec-head, .filters, .about-main > *:not(.stats), .edu-card, .stat, .marquee, .contact > div > *:not(.reach), .contact form, .reach li');
+    const seen = new Set();
+    const revealIO = new IntersectionObserver(es => es.forEach(en => {
+      if (!en.isIntersecting) return;
+      revealIO.unobserve(en.target);
+      en.target.classList.add('in');
+      /* drop helper classes afterwards so hover transforms/transitions work normally */
+      setTimeout(() => { en.target.classList.remove('rv', 'in'); en.target.style.removeProperty('--d'); }, 1300);
+    }), { threshold: .12, rootMargin: '0px 0px -6% 0px' });
+    targets.forEach((el, i) => {
+      if (seen.has(el) || el.closest('.hero')) return;
+      seen.add(el);
+      el.classList.add('rv');
+      el.style.setProperty('--d', (i % 4) * 90 + 'ms');
+      revealIO.observe(el);
+    });
+  }
+
   /* ---------- init ---------- */
   const pfp = $('.profile-photo');
   if (pfp) { const hide = () => pfp.remove(); pfp.addEventListener('error', hide); if (pfp.complete && !pfp.naturalWidth) hide(); }
@@ -459,6 +516,7 @@
   applyLang(lang);
   renderBoard();
   spy();
+  onScroll();
   setTimeout(measure, 400);
   requestAnimationFrame(frame);
 })();

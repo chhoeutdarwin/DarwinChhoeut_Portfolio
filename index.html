@@ -9,10 +9,13 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23fbb02d'/%3E%3Ctext x='32' y='42' font-size='28' font-weight='800' text-anchor='middle' fill='%230e1625' font-family='Arial'%3ECD%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&family=Kantumruy+Pro:wght@400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+<div class="bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><b class="spot"></b></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
 <a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
 
@@ -26,7 +29,7 @@
           <li><a href="#home" data-i18n="nav.home">Home</a></li>
           <li><a href="#about" data-i18n="nav.about">About Me</a></li>
           <!-- <li><a href="#experience" data-i18n="nav.experience">Experience</a></li> -->
-          <li><a href="#projects" data-i18n="nav.projects">My work</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">My Work</a></li>
           <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
         </ul>
       </nav>
@@ -77,55 +80,100 @@
       <aside class="portrait-wrap" aria-label="Portrait">
         <figure class="profile-card">
           <img class="profile-photo" src="assets/images/profile/pfp.jpg" alt="Portrait of Chhoeut Darwin" width="720" height="900" fetchpriority="high">
-          <figcaption class="profile-name">CHHOEUT DARWIN</figcaption>
+          <figcaption class="profile-name" data-i18n="portrait.name">CHHOEUT DARWIN</figcaption>
           <span class="profile-star" aria-hidden="true">✱</span>
+          <!-- <span class="float-chip c1" aria-hidden="true"><i></i>Fast Learner</span> -->
+          <!-- <span class="float-chip c2" aria-hidden="true"><i></i>HTML · CSS · JS</span> -->
         </figure>
       </aside>
     </div>
   </section>
 
   <section class="section" id="about">
-    <div class="wrap about">
-      <div>
-        <div class="education-list">
-          <h3 class="education-title" data-i18n="about.education">Education</h3>
-          <article class="edu">
-            <div class="cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v6"/></svg></div>
-            <div>
-              <h4>Build Bright University</h4>
-              <p data-i18n="edu.degree">Bachelor of Science in Information Technology</p>
-              <p class="edu-location" data-i18n="edu.location">Siem Reap, Cambodia</p>
-              <small>2022 – 2026 · GPA 3.32 / 4.00 · <span data-i18n="edu.note">Graduated with academic excellence</span></small>
-            </div>
-          </article>
-          <article class="edu">
-            <div class="cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v6"/></svg></div>
-            <div>
-              <h4>Angkor High School</h4>
-              <p data-i18n="edu.highSchoolDegree">BacII · High School Diploma</p>
-              <small>2021 – 2022 · <span data-i18n="edu.highSchoolNote">Completed Grade 12</span></small>
-            </div>
-          </article>
+    <div class="wrap">
+      <div class="about">
+        <div class="about-main">
+          <!-- <span class="status"><i aria-hidden="true"></i><span data-i18n="about.status">Open for internships &amp; freelance</span></span> -->
+          <h2 class="about-label" data-i18n="about.heading">About Me</h2>
+          <h3 class="traits"><span data-i18n="about.traits.first">CHHOEUT DARWIN</span><span data-i18n="about.traits.second">DARWIN</span></h3>
+          <p class="bio" data-i18n="about.bio">I'm an Information Technology graduate who combines thoughtful design with well-built code. I enjoy creating clear, useful digital experiences that look polished, work smoothly, and make sense from the first interaction.</p>
+          <!-- <ul class="facts">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-i18n="edu.location">Siem Reap, Cambodia</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v6"/></svg><span data-i18n="about.grad">IT Graduate · 2026</span></li>
+          </ul> -->
+          <div class="stats">
+            <div class="stat"><b data-count="7" data-suffix="+">7+</b><span data-i18n="about.projects">Projects Completed</span></div>
+            <div class="stat"><b data-count="2">2</b><span data-i18n="about.fields">Design &amp; Dev Fields</span></div>
+            <div class="stat"><b data-count="4">4</b><span data-i18n="about.years">Years of Study</span></div>
+          </div>
+          <div class="about-cta">
+            <a class="btn gold" href="assets/cv/DarwinChhoeut_CV.pdf" download><span data-i18n="about.downloadCv">Download CV</span><span aria-hidden="true">↗</span></a>
+            <a class="btn dash" href="#contact" data-i18n="about.talk">Get in touch</a>
+          </div>
         </div>
+
+        <aside class="edu-card" aria-labelledby="eduTitle">
+          <div class="edu-head">
+            <h3 class="education-title" id="eduTitle" data-i18n="about.education">Education</h3>
+            <span class="edu-badge" data-i18n="about.badge">Class of 2026</span>
+          </div>
+          <ol class="etl">
+            <li class="etl-item">
+              <span class="etl-node" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v6"/></svg></span>
+              <div class="etl-body">
+                <time>2022 – 2026</time>
+                <h4>Build Bright University</h4>
+                <p class="deg" data-i18n="edu.degree">Bachelor of Science in Information Technology</p>
+                <p class="loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-i18n="edu.location">Siem Reap, Cambodia</span></p>
+              </div>
+            </li>
+            <li class="etl-item">
+              <span class="etl-node sm" aria-hidden="true"></span>
+              <div class="etl-body">
+                <time>2021 – 2022</time>
+                <h4>Angkor High School</h4>
+                <p class="deg" data-i18n="edu.highSchoolDegree">BacII · High School Diploma</p>
+                <p class="note" data-i18n="edu.highSchoolNote">Completed Grade 12</p>
+              </div>
+            </li>
+          </ol>
+          <section class="edu-certs" aria-labelledby="certTitle">
+            <h4 id="certTitle" data-i18n="about.certifications">Certifications &amp; Courses</h4>
+            <article class="edu-cert">
+              <span class="edu-cert-mark degree" aria-hidden="true">BSc</span>
+              <div class="edu-cert-info">
+                <h5>Bachelor of Science in Information Technology</h5>
+                <p><time datetime="2026">2026</time><span aria-hidden="true"> · </span>Build Bright University</p>
+              </div>
+            </article>
+            <article class="edu-cert">
+              <span class="edu-cert-mark" aria-hidden="true">MS</span>
+              <div class="edu-cert-info">
+                <h5>Microsoft Office (Word, Excel, PowerPoint)</h5>
+                <p><time datetime="2023">2023</time><span aria-hidden="true"> · </span>SITS School</p>
+              </div>
+            </article>
+          </section>
+        </aside>
       </div>
-  
-      <div>        
-        <h2 class="about-label" data-i18n="about.heading">About Me</h2>
-        <h3 class="traits"><span data-i18n="about.traits.first">CHHOUET DARWIN</span><span data-i18n="about.traits.second">DARWIN</span></h3>
-        <p class="bio" data-i18n="about.bio">I'm an Information Technology graduate who combines thoughtful design with well-built code. I enjoy creating clear, useful digital experiences that look polished, work smoothly, and make sense from the first interaction.</p>
-        <div class="stats">
-          <div class="stat"><b data-count="7" data-suffix="+">7+</b><span data-i18n="about.projects">Projects Completed</span></div>
-          <div class="stat"><b data-count="2">2</b><span data-i18n="about.fields">Design &amp; Dev Fields</span></div>
-          <div class="stat"><b data-count="4">4</b><span data-i18n="about.years">Years of Study</span></div>
-        </div>
-        <div class="sign">
-          <a class="btn dash" href="assets/cv/DarwinChhoeut_CV.pdf" download><span data-i18n="about.downloadCv">Download CV</span><span aria-hidden="true">↗</span></a>
-          <em aria-hidden="true">Chhoeut Darwin</em>
+
+      <div class="marquee">
+        <p class="mq-title" data-i18n="about.tools">Tools I work with</p>
+        <div class="mq-view">
+          <div class="mq-track">
+            <ul class="mq-set">
+              <li style="--c:#a259ff"><i></i>Figma</li><li style="--c:#31a8ff"><i></i>Photoshop</li><li style="--c:#00c4cc"><i></i>Canva</li><li style="--c:#e34f26"><i></i>HTML5</li><li style="--c:#1572b6"><i></i>CSS3</li><li style="--c:#f7df1e"><i></i>JavaScript</li><li style="--c:#f05032"><i></i>Git</li><li style="--c:#4479a1"><i></i>MySQL</li><li style="--c:#007acc"><i></i>VS Code</li>
+            </ul>
+            <ul class="mq-set" aria-hidden="true">
+              <li style="--c:#a259ff"><i></i>Figma</li><li style="--c:#31a8ff"><i></i>Photoshop</li><li style="--c:#00c4cc"><i></i>Canva</li><li style="--c:#e34f26"><i></i>HTML5</li><li style="--c:#1572b6"><i></i>CSS3</li><li style="--c:#f7df1e"><i></i>JavaScript</li><li style="--c:#f05032"><i></i>Git</li><li style="--c:#4479a1"><i></i>MySQL</li><li style="--c:#007acc"><i></i>VS Code</li>
+            </ul>
+          </div>
         </div>
       </div>
     </div>
   </section>
-<section class="section" id="experience" style="padding-top:0">
+<section class="section" id="experience" style="padding:0"></section>
+  <!-- Experience block (disabled). If you re-enable it, move it inside the <section> above. -->
     <!-- <div class="wrap">
       <div class="sec-head">
         <h2 class="h2" data-i18n="exp.title">Experience &amp; Skills</h2>
@@ -283,6 +331,7 @@
   </div>
 </footer>
 
+<button class="totop" id="toTop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <div class="doglane" id="dogLane"></div>
 <div class="sky" id="sky"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
