@@ -338,20 +338,33 @@
 
   /* ====================== PETS ====================== */
   const SVG = {
-    cat: `<svg viewBox="0 0 120 80" aria-label="cat"><g class="body">
+    cat: `<svg viewBox="0 0 120 80" aria-hidden="true"><g class="body">
       <path class="tail" d="M28 48 C6 50 2 22 18 14" fill="none" stroke="var(--pet-stroke)" stroke-width="11" stroke-linecap="round"/>
-      <path class="tail" d="M28 48 C6 50 2 22 18 14" fill="none" stroke="#fbb02d" stroke-width="7" stroke-linecap="round"/>
-      <g class="leg b"><rect class="o" x="42" y="50" width="8" height="26" rx="4" fill="#d68f10"/></g>
-      <g class="leg a"><rect class="o" x="72" y="50" width="8" height="26" rx="4" fill="#d68f10"/></g>
-      <ellipse class="o" cx="58" cy="44" rx="32" ry="15" fill="#fbb02d"/>
-      <path d="M48 31 l2 9 M58 30 l1 10 M68 31 l-1 9" fill="none" stroke="#d68f10" stroke-width="2.4" stroke-linecap="round"/>
-      <g class="leg a"><rect class="o" x="28" y="50" width="8" height="26" rx="4" fill="#fbb02d"/></g>
-      <g class="leg b"><rect class="o" x="82" y="50" width="8" height="26" rx="4" fill="#fbb02d"/></g>
-      <path class="o" d="M80 24 L81 5 L95 17z" fill="#fbb02d"/><path class="o" d="M96 17 L108 6 L107 27z" fill="#fbb02d"/>
-      <circle class="o" cx="93" cy="32" r="15" fill="#fbb02d"/>
+      <path class="tail" d="M28 48 C6 50 2 22 18 14" fill="none" stroke="var(--teal)" stroke-width="7" stroke-linecap="round"/>
+      <g class="leg b"><rect class="o" x="42" y="50" width="8" height="26" rx="4" fill="var(--surface2)"/></g>
+      <g class="leg a"><rect class="o" x="72" y="50" width="8" height="26" rx="4" fill="var(--surface2)"/></g>
+      <ellipse class="o" cx="58" cy="44" rx="32" ry="15" fill="var(--teal)"/>
+      <path d="M48 31 l2 9 M58 30 l1 10 M68 31 l-1 9" fill="none" stroke="var(--surface2)" stroke-width="2.4" stroke-linecap="round"/>
+      <g class="leg a"><rect class="o" x="28" y="50" width="8" height="26" rx="4" fill="var(--teal)"/></g>
+      <g class="leg b"><rect class="o" x="82" y="50" width="8" height="26" rx="4" fill="var(--teal)"/></g>
+      <path class="o" d="M80 24 L81 5 L95 17z" fill="var(--teal)"/><path class="o" d="M96 17 L108 6 L107 27z" fill="var(--teal)"/>
+      <circle class="o" cx="93" cy="32" r="15" fill="var(--teal)"/>
       <ellipse cx="98" cy="30" rx="2.2" ry="3" fill="#0a101c"/><ellipse cx="108" cy="31" rx="1.8" ry="2.6" fill="#0a101c" opacity=".0"/>
       <path d="M103 35 l4 0 l-2 3z" fill="#f47a8d"/>
       <path d="M104 38 l13 -3 M104 39 l13 2" stroke="#0a101c" stroke-width="1.2" stroke-linecap="round" fill="none"/></g></svg>`,
+    dog: `<svg viewBox="0 0 100 70" aria-hidden="true"><g class="body">
+      <path class="tail" d="M25 42 C10 43 7 31 16 26" fill="none" stroke="var(--teal)" stroke-width="5" stroke-linecap="round"/>
+      <g class="leg b"><rect class="o" x="34" y="48" width="7" height="18" rx="3.5" fill="var(--muted)"/></g>
+      <g class="leg a"><rect class="o" x="61" y="48" width="7" height="18" rx="3.5" fill="var(--muted)"/></g>
+      <ellipse class="o" cx="49" cy="43" rx="27" ry="13" fill="var(--muted)"/>
+      <path class="o" d="M62 31L72 33L73 46L61 47z" fill="var(--teal)"/>
+      <path class="o" d="M65 31Q68 18 80 22Q89 25 86 37L78 43L68 39z" fill="var(--muted)"/>
+      <path class="o" d="M72 24Q70 15 77 18L80 27z" fill="var(--teal)"/>
+      <ellipse cx="83" cy="34" rx="2" ry="2.4" fill="var(--pet-stroke)"/>
+      <ellipse class="o" cx="89" cy="37" rx="7" ry="5" fill="var(--muted)"/>
+      <circle cx="94" cy="35" r="1.8" fill="var(--pet-stroke)"/>
+      <path d="M37 39L59 40" stroke="var(--teal)" stroke-width="2.5" stroke-linecap="round"/>
+    </g></svg>`,
     bird: `<svg viewBox="0 0 64 44" aria-label="bird"><g>
       <path class="o" d="M16 22 L2 14 L4 28z" fill="#0d8f82"/>
       <ellipse class="o" cx="28" cy="25" rx="15" ry="10" fill="#14b8a6"/>
@@ -382,13 +395,25 @@
   function hop(el) { el.classList.remove('hop'); void el.offsetWidth; el.classList.add('hop'); setTimeout(() => el.classList.remove('hop'), 520); }
 
   const cat = makePet('cat', $('#catLane'));
-  cat.addEventListener('click', () => { bubble(cat, t('pet.cat')); hop(cat); });
+  const dog = makePet('dog', $('#catLane'));
+  cat.style.pointerEvents = dog.style.pointerEvents = 'none';
+  cat.querySelector('svg').style.pointerEvents = dog.querySelector('svg').style.pointerEvents = 'none';
 
-  const C = { x: 40, dir: 1, mode: 'walk', until: 0, min: 0, max: 400, w: 78 };
+  const C = { catX: 40, dogX: 0, dir: 1, min: 0, max: 400, gap: 12, width: 63 };
   function measure() {
     const r = $('#pill').getBoundingClientRect();
-    C.w = cat.offsetWidth || 78; C.min = r.left + 18; C.max = Math.max(C.min + 40, r.right - C.w - 18);
-    if (C.x > C.max) C.x = C.max;
+    C.width = Math.max(cat.offsetWidth || 63, dog.offsetWidth || 52);
+    C.min = r.left + 8; C.max = Math.max(C.min + 40, r.right - C.width - 8);
+    C.gap = Math.max(4, Math.min(24, (C.max - C.min) * .095));
+    if (C.dir > 0) { C.catX = C.min + C.gap; C.dogX = C.min; }
+    else { C.catX = C.max - C.gap; C.dogX = C.max; }
+  }
+  function burstAt(x) {
+    const burst = document.createElement('span');
+    burst.className = 'catch-burst';
+    burst.style.left = x + 'px';
+    $('#catLane').appendChild(burst);
+    setTimeout(() => burst.remove(), 520);
   }
   addEventListener('resize', measure); measure();
   addEventListener('scroll', spy, { passive: true });
@@ -409,19 +434,26 @@
   function frame(now) {
     const dt = Math.min(.05, (now - prev) / 1000); prev = now;
     if (petState.on) {
-      /* cat patrols the nav pill */
-      if (now > C.until) {
-        const r = Math.random();
-        if (C.mode === 'walk') { if (r < .45) { C.mode = 'sit'; C.until = now + 1800 + Math.random() * 2200; } else C.until = now + 2500 + Math.random() * 3500; }
-        else { C.mode = 'walk'; if (Math.random() < .5) C.dir *= -1; C.until = now + 3000 + Math.random() * 4000; }
+      /* the dog chases the cat and catches it at each end of the nav pill */
+      if (!reduce) {
+        const range = C.max - C.min, catSpeed = 40, dogSpeed = catSpeed * range / (range - C.gap);
+        C.catX += C.dir * catSpeed * dt;
+        C.dogX += C.dir * dogSpeed * dt;
+        if (C.dir > 0 && C.catX >= C.max) {
+          C.catX = C.max; C.dogX = C.max;
+          burstAt(C.max + C.width / 2); hop(cat); hop(dog);
+          C.dir = -1; C.catX = C.max - C.gap; C.dogX = C.max;
+        } else if (C.dir < 0 && C.catX <= C.min) {
+          C.catX = C.min; C.dogX = C.min;
+          burstAt(C.min + C.width / 2); hop(cat); hop(dog);
+          C.dir = 1; C.catX = C.min + C.gap; C.dogX = C.min;
+        }
       }
-      if (C.mode === 'walk') {
-        C.x += C.dir * 46 * dt;
-        if (C.x >= C.max) { C.x = C.max; C.dir = -1; } else if (C.x <= C.min) { C.x = C.min; C.dir = 1; }
-      }
-      cat.classList.toggle('walk', C.mode === 'walk' && !reduce);
-      cat.style.transform = `translate3d(${C.x}px,0,0)`;
-      cat.firstChild.style.transform = C.dir < 0 ? 'scaleX(-1)' : '';
+      const bounce = reduce ? 0 : Math.sin(now * .015) * 1.5;
+      cat.classList.toggle('walk', !reduce); dog.classList.toggle('walk', !reduce);
+      cat.style.transform = `translate3d(${C.catX}px,${bounce}px,0)`;
+      dog.style.transform = `translate3d(${C.dogX}px,${bounce + 2}px,0)`;
+      cat.firstChild.style.transform = dog.firstChild.style.transform = C.dir < 0 ? 'scaleX(-1)' : '';
 
       /* bird crosses the sky */
       if (!bird && now > nextBird && !document.hidden) spawnBird(now);
