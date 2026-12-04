@@ -442,13 +442,13 @@
   }
 
   /* ====================== VISUAL REFRESH (background + UX) ====================== */
-  /* cursor spotlight: moves the grid glow + warm light behind the page (mouse only) */
+  /* cursor spotlight: smoothly tracks mouse movement across the background */
   if (matchMedia('(hover:hover) and (pointer:fine)').matches && !reduce) {
     let mx = innerWidth * .72, my = innerHeight * .24, tx = mx, ty = my, raf = 0;
     const glide = () => {
       mx += (tx - mx) * .14; my += (ty - my) * .14;
-      root.style.setProperty('--mx', mx.toFixed(1) + 'px');
-      root.style.setProperty('--my', my.toFixed(1) + 'px');
+      root.style.setProperty('--mouse-x', mx.toFixed(1) + 'px');
+      root.style.setProperty('--mouse-y', my.toFixed(1) + 'px');
       raf = (Math.abs(tx - mx) + Math.abs(ty - my) > .5) ? requestAnimationFrame(glide) : 0;
     };
     addEventListener('pointermove', e => { tx = e.clientX; ty = e.clientY; if (!raf) raf = requestAnimationFrame(glide); }, { passive: true });

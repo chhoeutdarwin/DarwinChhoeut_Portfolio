@@ -5,7 +5,8 @@
   --bg:#0e1625; --surface:#14213a; --surface2:#1b2c4b; --text:#f0f7f3; --muted:rgba(207,225,218,.8);
   --line:rgba(240,247,243,.15); --teal:#14b8a6; --teal-soft:rgba(20,184,166,.16);
   --gold:#fbb02d; --gold-text:#fbb02d; --on-gold:#0e1625; --pet-stroke:#0a101c;
-  --shadow:0 22px 50px rgba(0,0,0,.45); --glow:rgba(20,184,166,.18);
+  --spot-glow:rgba(20,184,166,.22);
+  --shadow:0 22px 50px rgba(0,0,0,.45);
   --f-display:"Kantumruy Pro",system-ui,sans-serif;
   --f-body:"Kantumruy Pro",system-ui,sans-serif;
   --f-script:"Kantumruy Pro",system-ui,sans-serif;
@@ -17,18 +18,20 @@
     --bg:#faf9f6; --surface:#ffffff; --surface2:#f0eee8; --text:#012c4e; --muted:#475569;
     --line:rgba(1,44,78,.16); --teal:#0f766e; --teal-soft:rgba(15,118,110,.1);
     --gold:#fbb02d; --gold-text:#8f6200; --on-gold:#012c4e; --pet-stroke:#012c4e;
-    --shadow:0 22px 44px rgba(1,44,78,.16); --glow:rgba(251,176,45,.25); color-scheme:light;
+    --spot-glow:rgba(15,118,110,.14);
+    --shadow:0 22px 44px rgba(1,44,78,.16); color-scheme:light;
   }
 }
 :root[data-theme="light"]{
   --bg:#faf9f6; --surface:#ffffff; --surface2:#f0eee8; --text:#012c4e; --muted:#475569;
   --line:rgba(1,44,78,.16); --teal:#0f766e; --teal-soft:rgba(15,118,110,.1);
   --gold:#fbb02d; --gold-text:#8f6200; --on-gold:#012c4e; --pet-stroke:#012c4e;
-  --shadow:0 22px 44px rgba(1,44,78,.16); --glow:rgba(251,176,45,.25); color-scheme:light;
+  --spot-glow:rgba(15,118,110,.14);
+  --shadow:0 22px 44px rgba(1,44,78,.16); color-scheme:light;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(ellipse at 12% 18%,color-mix(in srgb,var(--teal) 12%,transparent),transparent 38%),radial-gradient(ellipse at 88% 62%,color-mix(in srgb,var(--gold) 7%,transparent),transparent 42%),linear-gradient(135deg,var(--bg),color-mix(in srgb,var(--bg) 84%,var(--surface)),var(--bg));color:var(--text);font-family:var(--f-body);font-size:16px;line-height:1.65;transition:background-color .3s,color .3s;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--f-body);font-size:16px;line-height:1.65;transition:background-color .3s,color .3s;overflow-x:hidden}
 html[lang="km"] body{line-height:1.85}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
 a{color:inherit}
@@ -73,9 +76,8 @@ button{font:inherit;color:inherit}
 
 /* ---------- hero ---------- */
 .hero{position:relative;padding:clamp(28px,5vw,64px) 0 clamp(64px,9vw,110px);overflow:clip}
-.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 420px at 82% 28%,var(--glow),transparent 70%),radial-gradient(420px 360px at 8% 88%,var(--teal-soft),transparent 70%);animation:drift 14s ease-in-out infinite alternate}
+.hero::before{display:none}
 .hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--line) 1px,transparent 1.4px);background-size:26px 26px;mask-image:linear-gradient(180deg,#000,transparent 85%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);opacity:.7}
-@keyframes drift{to{transform:translate3d(-18px,12px,0) scale(1.05)}}
 .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(28px,5vw,64px);align-items:center}
 .hello{font-size:1.3rem;color:var(--muted);margin-bottom:6px}
 .name{font:800 clamp(1.5rem,6.7vw,4.8rem)/1.05 var(--f-display);letter-spacing:-.045em;margin-bottom:18px;white-space:nowrap}
@@ -372,31 +374,20 @@ footer{padding:26px 0 46px;border-top:1px solid var(--line)}
    (appended last so it overrides earlier rules; delete this block to revert)
    ===================================================================== */
 :root{
-  --mx:72vw; --my:24vh;
+  --mouse-x:72vw; --mouse-y:24vh;
   --glass:color-mix(in srgb,var(--surface) 72%,transparent);
   --ease:cubic-bezier(.2,.75,.2,1);
 }
 html{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--gold) 55%,transparent) transparent}
 ::selection{background:var(--gold);color:var(--on-gold)}
-body{background:linear-gradient(180deg,var(--bg),color-mix(in srgb,var(--bg) 90%,var(--surface)) 60%,var(--bg))}
+body{background:var(--bg)}
 
-/* ---------- layered background: aurora + grid + grain + cursor spotlight ---------- */
+/* ---------- flat background + cursor spotlight grid ---------- */
 .bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.bg i{position:absolute;border-radius:50%;filter:blur(90px);will-change:transform}
-.bg .b1{width:48vmax;height:48vmax;left:-16vmax;top:-14vmax;background:radial-gradient(circle,var(--teal),transparent 68%);opacity:.5;animation:aur1 28s ease-in-out infinite alternate}
-.bg .b2{width:42vmax;height:42vmax;right:-14vmax;top:20vh;background:radial-gradient(circle,var(--gold),transparent 68%);opacity:.24;animation:aur2 34s ease-in-out infinite alternate}
-.bg .b3{width:46vmax;height:46vmax;left:14vw;bottom:-24vmax;background:radial-gradient(circle,#5b6cff,transparent 68%);opacity:.28;animation:aur3 40s ease-in-out infinite alternate}
-@keyframes aur1{to{transform:translate3d(9vmax,7vmax,0) scale(1.12)}}
-@keyframes aur2{to{transform:translate3d(-8vmax,-6vmax,0) scale(.92)}}
-@keyframes aur3{to{transform:translate3d(-10vmax,-5vmax,0) scale(1.08)}}
-.bg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;opacity:.55;-webkit-mask-image:radial-gradient(480px circle at var(--mx) var(--my),#000,transparent 72%);mask-image:radial-gradient(480px circle at var(--mx) var(--my),#000,transparent 72%)}
-.bg::after{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");opacity:.07;mix-blend-mode:overlay}
-.bg .spot{position:absolute;inset:0;background:radial-gradient(560px circle at var(--mx) var(--my),color-mix(in srgb,var(--gold) 11%,transparent),transparent 62%)}
-:root[data-theme="light"] .bg i{opacity:.3}
-:root[data-theme="light"] .bg .b2{opacity:.4}
-:root[data-theme="light"] .bg::after{opacity:.05;mix-blend-mode:multiply}
+.bg::before,.bg::after{content:"";position:absolute;inset:0;pointer-events:none}
+.bg::before{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;opacity:.2}
+.bg::after{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px),radial-gradient(circle 480px at var(--mouse-x) var(--mouse-y),var(--spot-glow),transparent 72%);background-size:64px 64px,64px 64px,auto;opacity:.85;-webkit-mask-image:radial-gradient(circle 480px at var(--mouse-x) var(--mouse-y),#000,transparent 72%);mask-image:radial-gradient(circle 480px at var(--mouse-x) var(--mouse-y),#000,transparent 72%)}
 .hero::after{display:none}
-.hero::before{opacity:.7}
 
 /* ---------- scroll progress + back to top ---------- */
 .progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:70;pointer-events:none;transform-origin:0 50%;transform:scaleX(var(--p,0));background:linear-gradient(90deg,var(--teal),var(--gold));box-shadow:0 0 12px color-mix(in srgb,var(--gold) 60%,transparent)}
@@ -485,8 +476,6 @@ footer{background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--bg)
 
 /* ---------- responsive tweaks ---------- */
 @media (max-width:700px){
-  .bg i{filter:blur(60px)}
-  .bg .b3{display:none}
   .float-chip.c1{left:-12px}
   .float-chip.c2{right:-14px}
   .totop{width:42px;height:42px}
@@ -494,10 +483,8 @@ footer{background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--bg)
 @media (max-width:520px){
   .float-chip{padding:6px 11px;font-size:.72rem}
 }
-@media (hover:none){.bg::before{-webkit-mask-image:none;mask-image:none;opacity:.18}}
-
 @media (prefers-reduced-motion: reduce){
-  .bg i,.float-chip,.float-chip i,.hero .portrait-wrap::before{animation:none!important}
+  .float-chip,.float-chip i,.hero .portrait-wrap::before{animation:none!important}
   .rv{opacity:1;transform:none;transition:none}
 }
 
@@ -521,7 +508,6 @@ footer{background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--bg)
 
 /* education card + timeline */
 .edu-card{position:relative;align-self:start;overflow:hidden;padding:clamp(18px,2.2vw,28px);border-radius:28px;background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:var(--shadow)}
-.edu-card::before{content:"";position:absolute;right:-90px;top:-90px;width:270px;height:270px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--gold) 22%,transparent),transparent 70%);pointer-events:none}
 .edu-head{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
 .edu-head .education-title{font:800 1.4rem var(--f-display);color:var(--text)}
 .edu-badge{padding:6px 14px;border-radius:999px;background:linear-gradient(135deg,var(--gold),#f08a1c);color:var(--on-gold);font-weight:800;font-size:.78rem;white-space:nowrap}
