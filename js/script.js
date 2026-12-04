@@ -20,12 +20,12 @@
       "hero.role":"Junior Web Designer","hero.role2":"Web Developer",
       "hero.lead":"I design and build conversion-focused interfaces that look polished, load fast, and feel effortless on every device.",
       "hero.projects":"View Projects","hero.downloadCv":"Download CV",
-      "hero.freelance":"Available for freelance","hero.based":"Based in Siem Reap, Cambodia","hero.fast":"Fast delivery, clean code",
+      "hero.freelance":"Available for freelance","hero.based":"Based in Siem Reap, Cambodia","hero.fast":"Open for internships",
       "portrait.name":"Chhoeut Darwin",
 
       /* about */
       "about.heading":"About Me","about.education":"Education","about.certifications":"Certifications & Courses",
-      "about.traits.first":"Chhoeut Darwin","about.traits.second":"Risk-taker",
+      "about.traits.first":"Chhoeut Darwin","about.traits.second":"I Develop & Design",
       "about.bio":"I'm an Information Technology graduate who combines thoughtful design with well-built code. I enjoy creating clear, useful digital experiences that look polished, work smoothly, and make sense from the first interaction.",
       "about.projects":"Projects Completed","about.fields":"Design & Dev Fields","about.years":"Years of Study","about.downloadCv":"Download CV",
       "edu.degree":"Bachelor of Science in Information Technology","edu.location":"Siem Reap, Cambodia","edu.note":"Graduated with academic excellence",
@@ -84,7 +84,7 @@
       "hero.role":"អ្នករចនាគេហទំព័រ","hero.role2":"អ្នកអភិវឌ្ឍន៍គេហទំព័រ",
       "hero.lead":"ខ្ញុំរចនា និងបង្កើតចំណុចប្រទាក់ដែលស្អាត ឆាប់រហ័ស និងងាយស្រួលប្រើនៅលើគ្រប់ឧបករណ៍។",
       "hero.projects":"មើលគម្រោង","hero.downloadCv":"ទាញយក CV",
-      "hero.freelance":"ទទួលការងារឯករាជ្យ","hero.based":"នៅសៀមរាប កម្ពុជា","hero.fast":"បញ្ចប់លឿន កូដស្អាត",
+      "hero.freelance":"ទទួលការងារឯករាជ្យ","hero.based":"នៅសៀមរាប កម្ពុជា","hero.fast":"ស្វែងរកឱកាសកម្មសិក្សា",
       "portrait.name":"ឈឿត ដាវីន",
 
       /* about */
